@@ -4,18 +4,18 @@ import type { TranslationMap } from "./i18n";
 export const pageEntries: TranslationMap[] = [
   // ───── Page titles and meta descriptions ─────
   {
-    fr: "Morocco Europe Consulting (MEC) | Cabinet comptable à Tanger, Maroc",
-    nl: "Morocco Europe Consulting (MEC) | Boekhoudkantoor in Tanger, Marokko",
-    en: "Morocco Europe Consulting (MEC) | Accounting Firm in Tangier, Morocco",
-    es: "Morocco Europe Consulting (MEC) | Asesoría contable en Tánger, Marruecos",
-    ar: "Morocco Europe Consulting (MEC) | مكتب محاسبة في طنجة، المغرب"
+    fr: "Morocco Europe Consulting | Cabinet comptable à Tanger",
+    nl: "Morocco Europe Consulting | Boekhoudkantoor in Tanger",
+    en: "Morocco Europe Consulting | Accounting Firm in Tangier",
+    es: "Morocco Europe Consulting | Asesoría contable en Tánger",
+    ar: "Morocco Europe Consulting | مكتب محاسبة في طنجة"
   },
   {
-    fr: "Cabinet comptable et de conseil financier à Tanger : comptabilité, fiscalité, audit, création et implantation d’entreprise au Maroc, pour PME, investisseurs et MRE. Première consultation gratuite.",
-    nl: "Boekhoud- en financieel adviesbureau in Tanger: boekhouding, fiscaliteit, audit, oprichting en vestiging van bedrijven in Marokko, voor kmo's, investeerders en Marokkanen in het buitenland. Eerste gesprek gratis.",
-    en: "Accounting and financial advisory firm in Tangier: bookkeeping, tax, audit, company formation and business set-up in Morocco for SMEs, investors and Moroccans abroad. First consultation free.",
-    es: "Asesoría contable y financiera en Tánger: contabilidad, fiscalidad, auditoría, creación e implantación de empresas en Marruecos para pymes, inversores y marroquíes residentes en el extranjero. Primera consulta gratuita.",
-    ar: "مكتب محاسبة واستشارة مالية في طنجة: المحاسبة والجبايات والتدقيق وتأسيس الشركات وتوطينها في المغرب، للمقاولات الصغرى والمتوسطة والمستثمرين والمغاربة المقيمين بالخارج. الاستشارة الأولى مجانية."
+    fr: "MEC, cabinet comptable à Tanger : comptabilité, fiscalité, audit, création et implantation d’entreprise au Maroc pour PME, investisseurs et MRE.",
+    nl: "MEC, boekhoudkantoor in Tanger: boekhouding, fiscaliteit, audit, oprichting en vestiging van bedrijven in Marokko voor kmo's en investeerders.",
+    en: "MEC, accounting firm in Tangier: bookkeeping, tax, audit, company formation and business set-up in Morocco for SMEs, investors and Moroccans abroad.",
+    es: "MEC, asesoría contable en Tánger: contabilidad, fiscalidad, auditoría, creación e implantación de empresas en Marruecos para pymes e inversores.",
+    ar: "MEC، مكتب محاسبة في طنجة: المحاسبة والجبايات والتدقيق وتأسيس الشركات وتوطينها في المغرب للمقاولات والمستثمرين ومغاربة العالم."
   },
   {
     fr: "À propos de MEC",
@@ -88,31 +88,31 @@ export const pageEntries: TranslationMap[] = [
     ar: "أدلة عملية من MEC حول تأسيس المقاولات في المغرب والخزينة والحاجة إلى رأس المال العامل والقيادة المالية والتدقيق والعمليات بين المغرب وأوروبا."
   },
   {
-    fr: "Comptabilité d’entreprise à Tanger : tenue, bilans, déclarations",
-    nl: "Bedrijfsboekhouding in Tanger: boekhouding, jaarrekening, aangiftes",
-    en: "Company accounting in Tangier: bookkeeping, annual accounts, filings",
-    es: "Contabilidad de empresas en Tánger: registros, cuentas anuales, declaraciones",
-    ar: "محاسبة المقاولات في طنجة: مسك الحسابات والقوائم التركيبية والتصريحات"
+    fr: "Comptabilité d’entreprise à Tanger",
+    nl: "Bedrijfsboekhouding in Tanger",
+    en: "Company accounting in Tangier",
+    es: "Contabilidad de empresas en Tánger",
+    ar: "محاسبة المقاولات في طنجة"
   },
   {
-    fr: "Conseil financier entreprise au Maroc : trésorerie, investissement",
-    nl: "Financieel advies voor bedrijven in Marokko: thesaurie en investeringen",
-    en: "Business financial advice in Morocco: cash flow and investment",
-    es: "Asesoría financiera para empresas en Marruecos: tesorería e inversión",
-    ar: "الاستشارة المالية للمقاولات في المغرب: الخزينة والاستثمار"
+    fr: "Conseil financier d’entreprise au Maroc",
+    nl: "Financieel advies voor bedrijven in Marokko",
+    en: "Business financial advice in Morocco",
+    es: "Asesoría financiera de empresas en Marruecos",
+    ar: "الاستشارة المالية للمقاولات في المغرب"
   },
   {
-    fr: "Conseil en gestion d’entreprise au Maroc : pilotage, KPI",
-    nl: "Advies in bedrijfsbeheer in Marokko: sturing en KPI's",
-    en: "Business management consulting in Morocco: control and KPIs",
-    es: "Consultoría de gestión empresarial en Marruecos: control y KPI",
-    ar: "الاستشارة في تسيير المقاولات بالمغرب: القيادة ومؤشرات الأداء"
+    fr: "Conseil en gestion d’entreprise au Maroc",
+    nl: "Advies in bedrijfsbeheer in Marokko",
+    en: "Business management consulting in Morocco",
+    es: "Consultoría de gestión en Marruecos",
+    ar: "الاستشارة في تسيير المقاولات بالمغرب"
   },
   {
-    fr: "Implantation d’entreprise entre le Maroc et l’Europe",
-    nl: "Bedrijfsvestiging tussen Marokko en Europa",
+    fr: "Implantation d’entreprise Maroc-Europe",
+    nl: "Bedrijfsvestiging Marokko-Europa",
     en: "Business set-up between Morocco and Europe",
-    es: "Implantación de empresas entre Marruecos y Europa",
+    es: "Implantación de empresas Marruecos-Europa",
     ar: "توطين المقاولات بين المغرب وأوروبا"
   },
   {
@@ -123,18 +123,18 @@ export const pageEntries: TranslationMap[] = [
     ar: "التدقيق الداخلي ومراقبة التسيير في المغرب"
   },
   {
-    fr: "Accompagnement personnalisé des dirigeants au Maroc",
-    nl: "Persoonlijke begeleiding van bedrijfsleiders in Marokko",
-    en: "Personal support for business owners in Morocco",
-    es: "Acompañamiento personalizado de directivos en Marruecos",
-    ar: "مواكبة شخصية للمسيّرين في المغرب"
+    fr: "Accompagnement des dirigeants au Maroc",
+    nl: "Begeleiding van bedrijfsleiders in Marokko",
+    en: "Support for business owners in Morocco",
+    es: "Acompañamiento de directivos en Marruecos",
+    ar: "مواكبة المسيّرين في المغرب"
   },
   {
-    fr: "Import-export Maroc-Europe : conseil fiscal et financier",
-    nl: "Import-export Marokko-Europa: fiscaal en financieel advies",
-    en: "Morocco–Europe import-export: tax and financial advice",
-    es: "Importación-exportación Marruecos-Europa: asesoría fiscal y financiera",
-    ar: "الاستيراد والتصدير بين المغرب وأوروبا: استشارة جبائية ومالية"
+    fr: "Import-export Maroc-Europe : conseil fiscal",
+    nl: "Import-export Marokko-Europa: fiscaal advies",
+    en: "Morocco–Europe import-export: tax advice",
+    es: "Import-export Marruecos-Europa: asesoría",
+    ar: "الاستيراد والتصدير بين المغرب وأوروبا"
   },
   // ───── Keywords ─────
   { fr: "cabinet comptable Tanger", nl: "boekhoudkantoor Tanger", en: "accounting firm Tangier", es: "asesoría contable Tánger", ar: "مكتب محاسبة طنجة" },

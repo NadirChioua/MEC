@@ -16,10 +16,10 @@ import { localizedMetadata } from "./pageMeta";
 export const homeMetadata = (lang: Locale) =>
   localizedMetadata(lang, {
     path: "/",
-    title: "Morocco Europe Consulting (MEC) | Cabinet comptable à Tanger, Maroc",
+    title: "Morocco Europe Consulting | Cabinet comptable à Tanger",
     absoluteTitle: true,
     description:
-      "Cabinet comptable et de conseil financier à Tanger : comptabilité, fiscalité, audit, création et implantation d’entreprise au Maroc, pour PME, investisseurs et MRE. Première consultation gratuite.",
+      "MEC, cabinet comptable à Tanger : comptabilité, fiscalité, audit, création et implantation d’entreprise au Maroc pour PME, investisseurs et MRE.",
     keywords: ["cabinet comptable Tanger", "conseil financier Maroc", "création entreprise Maroc", "implantation entreprise Maroc", "audit Tanger", "fiscalité entreprise Maroc"]
   });
 

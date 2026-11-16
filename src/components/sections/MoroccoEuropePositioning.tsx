@@ -36,7 +36,7 @@ export function MoroccoEuropePositioning() {
         <div className="positioning-visual reveal">
           <Image src="/images/generated/mec-morocco-europe-bridge.webp" width={1600} height={840} sizes="(max-width: 900px) 100vw, 45vw" alt={tr("Équipe de conseil international discutant une stratégie Maroc Europe dans un bureau premium")} />
           <div className="positioning-seal">
-            <img loading="lazy" decoding="async" src="/images/brand/logo-mark.webp" alt="" aria-hidden="true" />
+            <img loading="lazy" decoding="async" src="/images/brand/logo-mark.webp" width={240} height={240} alt="" aria-hidden="true" />
             <span>Morocco-Europe advisory</span>
           </div>
         </div>

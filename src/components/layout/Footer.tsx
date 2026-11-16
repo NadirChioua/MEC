@@ -20,7 +20,7 @@ export function Footer() {
         <div className="footer-grid">
           <div>
             <Link prefetch={false} className="brand" href="/" aria-label="Accueil Morocco Europe Consulting" data-track="footer-logo" data-track-label="Footer — Logo">
-              <img loading="lazy" decoding="async" className="footer-logo" src="/images/brand/logo-footer.webp" alt={siteConfig.name} />
+              <img loading="lazy" decoding="async" className="footer-logo" src="/images/brand/logo-footer.webp" width={280} height={104} alt={siteConfig.name} />
             </Link>
             <p className="muted" style={{ marginTop: 18 }}>
               Morocco Europe Consulting (Maroc Europe Consulting, MEC Finance), cabinet comptable et de conseil financier à Tanger : comptabilité, fiscalité, audit et création d&apos;entreprise pour les sociétés qui opèrent entre le Maroc et l&apos;Europe.

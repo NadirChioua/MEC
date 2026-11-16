@@ -28,11 +28,15 @@ export function Header() {
           <img
             className="brand-logo brand-logo-main"
             src="/images/brand/logo-header.webp"
+            width={214}
+            height={58}
             alt={siteConfig.name}
           />
           <img
             className="brand-logo brand-logo-mark"
             src="/images/brand/logo-mark.webp"
+            width={46}
+            height={46}
             alt=""
             aria-hidden="true"
           />

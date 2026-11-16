@@ -12,13 +12,13 @@ import { absoluteUrl } from "@/lib/seo";
 import { localizedMetadata } from "./pageMeta";
 
 const seoTitles: Record<string, string> = {
-  comptabilite: "Comptabilité d’entreprise à Tanger : tenue, bilans, déclarations",
-  "conseil-financier": "Conseil financier entreprise au Maroc : trésorerie, investissement",
-  "gestion-entreprise": "Conseil en gestion d’entreprise au Maroc : pilotage, KPI",
-  "implantation-internationale": "Implantation d’entreprise entre le Maroc et l’Europe",
+  comptabilite: "Comptabilité d’entreprise à Tanger",
+  "conseil-financier": "Conseil financier d’entreprise au Maroc",
+  "gestion-entreprise": "Conseil en gestion d’entreprise au Maroc",
+  "implantation-internationale": "Implantation d’entreprise Maroc-Europe",
   "audit-controle": "Audit interne et contrôle de gestion au Maroc",
-  "accompagnement-personnalise": "Accompagnement personnalisé des dirigeants au Maroc",
-  "commerce-maroc-europe": "Import-export Maroc-Europe : conseil fiscal et financier"
+  "accompagnement-personnalise": "Accompagnement des dirigeants au Maroc",
+  "commerce-maroc-europe": "Import-export Maroc-Europe : conseil fiscal"
 };
 
 /**
