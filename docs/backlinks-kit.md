@@ -4,7 +4,7 @@ Complète `docs/backlinks-plan.md`. Ce fichier contient le texte à copier-colle
 
 **Pourquoi c'est urgent.** Search Console (18 oct – 30 nov 2026) : 5 830 impressions, 22 clics, position moyenne 41,9. Google montre déjà le site sur « fiscal representation morocco », « accounting company morocco », « transaction advisory morocco », mais en page 3 à 5. Le contenu et la technique sont en place ; ce qui manque, ce sont des sites qui citent MEC et des avis clients.
 
-**Règle n° 1 : les mêmes informations partout, caractère pour caractère.** Avant de commencer, confirmer l'adresse (le site dit « Rue Farabi », charika.ma et bt-africa.com disent « 20 Rue Cadi Ayyad ») et l'heure de fermeture (site : 18h00, Google Business : 17h00). Corriger ensuite le bloc ci-dessous si besoin.
+**Règle n° 1 : les mêmes informations partout, caractère pour caractère.** Confirmé le 1er décembre 2026 : adresse **Rue Farabi**, fermeture **18h00**. À corriger : Google Business Profile (indique 17h00), charika.ma et bt-africa.com (indiquent « 20 Rue Cadi Ayyad »).
 
 ---
 
@@ -18,7 +18,7 @@ Complète `docs/backlinks-plan.md`. Ce fichier contient le texte à copier-colle
 | Téléphone | +212 6 14 47 49 36 |
 | E-mail | contact@mecfinance.ma |
 | Site | https://www.mecfinance.ma |
-| Horaires | Lundi – vendredi, 9h00 – 18h00 *(à confirmer)* |
+| Horaires | Lundi – vendredi, 9h00 – 18h00 |
 | Catégorie principale | Cabinet comptable / Accounting firm |
 | Catégories secondaires | Conseil fiscal, Conseil aux entreprises, Création d'entreprise |
 | Langues | Français, arabe, anglais, espagnol, néerlandais *(à confirmer)* |
@@ -59,14 +59,14 @@ Cocher au fur et à mesure. « Lien » = le site met un lien vers mecfinance.ma.
 
 | ☐ | Site | Pourquoi | Langue |
 |---|---|---|---|
-| ☐ | Google Business Profile — corriger horaires, ajouter photos, services, description longue | Résultats Maps à Tanger | FR |
+| ☐ | Google Business Profile — passer la fermeture de 17h00 à 18h00, ajouter photos, services, description longue | Résultats Maps à Tanger | FR |
 | ☐ | Bing Places for Business (import depuis Google) | Bing est très utilisé aux Pays-Bas et en Belgique | FR/EN |
 | ☐ | Apple Business Connect | Plans sur iPhone | FR |
 | ☐ | Page entreprise LinkedIn + profils des associés liés à la page | Clients B2B en Europe ; lien | EN/FR |
 | ☐ | Page Facebook professionnelle (lien dans « À propos ») | Diaspora | FR/AR |
 | ☐ | Telecontact.ma (annuaire marocain) | Annuaire de référence au Maroc ; lien | FR |
 | ☐ | Kerix.net | Annuaire d'entreprises marocaines | FR |
-| ☐ | Charika.ma — demander la correction de l'adresse | Fiche déjà existante avec une autre adresse | FR |
+| ☐ | Charika.ma et bt-africa.com — demander la correction de l'adresse en « Rue Farabi » | Fiches existantes avec « 20 Rue Cadi Ayyad » | FR |
 | ☐ | Europages — fiche gratuite | Acheteurs européens ; lien | EN/FR |
 | ☐ | Kompass Maroc — fiche gratuite | Annuaire B2B international | FR/EN |
 
