@@ -238,7 +238,7 @@ export const intlLandingPages: SeoLandingPage[] = [
     eyebrow: "Accounting and control in Tangier",
     title: "Accounting and bookkeeping services in Morocco, from Tangier",
     description:
-      "MEC supports companies in Tangier with bookkeeping, tax filings, reporting, payroll, dashboards and financial control.",
+      "Accounting company in Morocco based in Tangier: bookkeeping, annual accounts, tax filings, payroll and reporting for SMEs, foreign subsidiaries and investors.",
     intro:
       "Morocco Europe Consulting helps managers, SMEs, subsidiaries and investors make their accounts reliable, meet their deadlines and turn their figures into decisions. Our Tangier-based team handles accounting, tax and financial follow-up with a clear and confidential approach.",
     imageSrc: "/images/sections/finance-table.webp",
@@ -258,6 +258,30 @@ export const intlLandingPages: SeoLandingPage[] = [
       {
         title: "Tangier: local presence, international view",
         text: "Being in Tangier makes it easy to work with companies across the Tanger-Tétouan-Al Hoceïma region, industrial and logistics players, and investors operating between Morocco and Europe."
+      },
+      {
+        title: "Bookkeeping services in Morocco: what is included",
+        text: "Bookkeeping is the base of every other obligation. We record your purchases, sales, bank and payroll entries under the Moroccan chart of accounts (CGNC), reconcile the bank accounts every month and keep the supporting documents in order, so the year-end closing and the tax returns rest on figures that have already been checked.",
+        items: ["Recording of purchases, sales and bank movements","Monthly bank reconciliation","Supplier and customer account follow-up","Organised supporting documents, paper or digital"]
+      },
+      {
+        title: "Tax filings and deadlines handled with the accounts",
+        text: "Accounting and tax are prepared together: VAT returns, corporate income tax instalments and annual return, withholding taxes and the annual financial statements. A shared calendar shows what is due, when, and who provides which document, so deadlines are anticipated rather than chased.",
+        items: ["VAT returns","Corporate income tax (IS) instalments and annual return","Withholding tax follow-up","Annual financial statements"]
+      },
+      {
+        title: "Payroll and social declarations",
+        text: "For companies with employees, payroll is prepared every month with the related social and tax declarations. We check the consistency between payroll, accounting entries and payments, which is often where errors appear first.",
+        items: ["Monthly payslips","Social security (CNSS) declarations","Income tax withheld on salaries","Payroll entries reconciled with the accounts"]
+      },
+      {
+        title: "Working with a foreign parent company",
+        text: "Subsidiaries of European groups need figures that make sense in Morocco and at group level. We keep the local accounts compliant and prepare the reporting package in the format the parent company expects, in English or French, with a clear link between local and group figures.",
+        items: ["Monthly or quarterly reporting package","Intragroup invoicing and reconciliations","Reporting in English or French","One contact for the local and group teams"]
+      },
+      {
+        title: "Changing accountant without losing time",
+        text: "When a company changes accountant, we organise the handover: recovery of the files and ledgers, review of the open points, then a takeover plan with dates, so that no filing is missed during the transition."
       }
     ],
     process: [
@@ -269,7 +293,11 @@ export const intlLandingPages: SeoLandingPage[] = [
     faq: [
       { question: "What accounting services does MEC offer in Tangier?", answer: "Bookkeeping and review, annual accounts, tax returns, deadline tracking, financial reporting and management dashboards, among others." },
       { question: "Do you work with foreign subsidiaries?", answer: "Yes. MEC supports Moroccan and international structures, notably on reporting, Morocco–Europe flows and administrative, financial and tax coordination." },
-      { question: "Can we start with a diagnosis?", answer: "Yes. A first conversation scopes the assignment: available documents, urgent points and the right follow-up frequency." }
+      { question: "Can we start with a diagnosis?", answer: "Yes. A first conversation scopes the assignment: available documents, urgent points and the right follow-up frequency." },
+      { question: "What is the difference between bookkeeping and accounting services?", answer: "Bookkeeping is the recording and reconciliation of transactions. Accounting services also cover the closing, the financial statements, the tax returns and the analysis of the figures. MEC can handle both or only the part you need." },
+      { question: "Can a foreign company use an accounting firm in Morocco remotely?", answer: "Yes. Documents are exchanged digitally and reviews are held by video call. Our team also receives clients by appointment in central Tangier." },
+      { question: "Which accounting standard is used in Morocco?", answer: "Moroccan companies keep their accounts under the Moroccan general accounting standard (CGNC). For subsidiaries, we also prepare the figures the parent company needs for its own reporting." },
+      { question: "How is the monthly fee set?", answer: "It depends on the volume of transactions, the number of employees and the reporting expected. We propose a fee after a first review of your situation." }
     ],
     relatedServices: [],
     keywords: ["accounting services Morocco", "bookkeeping Morocco", "accounting company Morocco", "accountant Tangier", "accounting firm Tangier", "payroll Morocco"]
@@ -324,7 +352,7 @@ export const intlLandingPages: SeoLandingPage[] = [
     slug: "implantacion-empresa-marruecos",
     group: "implantation",
     locale: "es",
-    seoTitle: "Implantar su empresa en Marruecos: filial o sucursal | MEC Tánger",
+    seoTitle: "Asesoría internacional en Marruecos: implantar su empresa | MEC",
     eyebrow: "Desarrollo Marruecos-Europa",
     title: "Implantar su empresa en Marruecos: filial, sucursal o alianza",
     description:
@@ -347,6 +375,11 @@ export const intlLandingPages: SeoLandingPage[] = [
       {
         title: "Construir el reporting hacia Europa",
         text: "Antes del arranque, defina el plan contable, la frecuencia de cierre, los indicadores, las responsabilidades y el formato de reporting hacia la matriz. Estas bases determinan la claridad de los primeros meses."
+      },
+      {
+        title: "Asesoría internacional para empresas españolas en Marruecos",
+        text: "Las empresas que trabajan entre España y Marruecos necesitan un interlocutor que entienda los dos lados: contabilidad y fiscalidad marroquíes, reporting hacia la matriz y coordinación con asesores en España. MEC reúne estos temas en un solo equipo en Tánger, a pocos kilómetros del Estrecho.",
+        items: ["Contabilidad y fiscalidad en Marruecos","Reporting hacia la matriz en España","Coordinación con asesores en España","Seguimiento en español o francés"]
       }
     ],
     process: [
@@ -358,7 +391,8 @@ export const intlLandingPages: SeoLandingPage[] = [
     faq: [
       { question: "¿Cómo puede una empresa española implantarse en Marruecos?", answer: "Existen varias opciones según la actividad y los objetivos. Un estudio de viabilidad compara estructura, gobernanza, fiscalidad, financiación, contratación y obligaciones regulatorias." },
       { question: "¿Por qué documentar los flujos entre la matriz y Marruecos?", answer: "La documentación aclara la naturaleza de cada pago, su tratamiento contable y fiscal, los justificantes bancarios y las responsabilidades entre entidades." },
-      { question: "¿MEC acompaña el reporting hacia la matriz?", answer: "Sí. MEC puede estructurar el cierre, los cuadros de mando y el reporting financiero para conectar las exigencias del grupo con las cifras de la entidad marroquí." }
+      { question: "¿MEC acompaña el reporting hacia la matriz?", answer: "Sí. MEC puede estructurar el cierre, los cuadros de mando y el reporting financiero para conectar las exigencias del grupo con las cifras de la entidad marroquí." },
+      { question: "¿Ofrece MEC asesoría internacional en Marruecos?", answer: "Sí. MEC acompaña a empresas extranjeras, en particular españolas y europeas, en contabilidad, fiscalidad, implantación y reporting en Marruecos, desde Tánger." }
     ],
     relatedServices: [],
     keywords: ["implantación empresa Marruecos", "filial en Marruecos", "sucursal en Marruecos", "invertir en Marruecos empresa", "empresa española en Marruecos"]
@@ -746,6 +780,15 @@ export const intlLandingPages: SeoLandingPage[] = [
       {
         title: "Plan what comes next: one-off contract or local entity",
         text: "If your business in Morocco grows, the question of a subsidiary, a branch or a local partner arises. We compare the scenarios with you and coordinate, when needed, with the relevant notary or lawyer."
+      },
+      {
+        title: "Typical situations we see",
+        text: "Fiscal representation questions usually come from foreign companies that invoice Moroccan clients without a local entity. The answer depends on the facts, which is why every file starts with a review.",
+        items: ["Foreign service provider working for a Moroccan client","European company performing a project or installation in Morocco","Software or consulting company invoicing Moroccan customers","Foreign company preparing a future establishment in Morocco"]
+      },
+      {
+        title: "What you need to provide",
+        text: "To assess your obligations we need the contracts or purchase orders, the invoices issued or planned, a description of the work performed in Morocco and its duration. For the appointment itself, the company's registration documents and the identity of its legal representative are required."
       }
     ],
     process: [
@@ -758,7 +801,9 @@ export const intlLandingPages: SeoLandingPage[] = [
       { question: "What is a fiscal representative in Morocco?", answer: "A person domiciled in Morocco appointed by a non-resident company to meet certain tax obligations on its behalf, in particular for VAT: returns, payments and contact with the tax administration." },
       { question: "Does my foreign company need a fiscal representative?", answer: "It depends on your operations, your clients and your presence in Morocco. MEC reviews your situation case by case before any step; the applicable rules are confirmed for your file." },
       { question: "Do I need to set up a company in Morocco?", answer: "Not necessarily. A one-off assignment can be performed without a local company. If the activity becomes long-term, we compare the options with you: subsidiary, branch or partnership." },
-      { question: "Can everything be handled remotely?", answer: "Yes, most of the follow-up is done remotely. Our team can also meet you by appointment in central Tangier." }
+      { question: "Can everything be handled remotely?", answer: "Yes, most of the follow-up is done remotely. Our team can also meet you by appointment in central Tangier." },
+      { question: "Is fiscal representation the same as setting up a branch?", answer: "No. A fiscal representative handles certain tax obligations for a non-resident company. A branch or a subsidiary is a permanent presence in Morocco with its own accounting and tax obligations." },
+      { question: "Who is your fiscal representation service for?", answer: "Foreign companies, mainly from Europe, that carry out operations in Morocco without a local entity and want one contact in Morocco for their tax obligations." }
     ],
     relatedServices: [],
     keywords: ["fiscal representation Morocco", "fiscal representative Morocco", "tax representative Morocco", "non-resident company VAT Morocco", "VAT representative Morocco"]
@@ -928,6 +973,20 @@ export const intlLandingPages: SeoLandingPage[] = [
       {
         title: "After the deal: integrate and manage",
         text: "A successful acquisition is also decided after signing. MEC can set up reporting to the buyer, monthly closing, dashboards and commitment tracking, in particular for European groups taking over a company in Morocco."
+      },
+      {
+        title: "Buy-side and vendor-side support",
+        text: "For a buyer or investor, the review identifies what could change the price or the structure of the deal. For a seller, preparing the figures before opening a data room avoids surprises during negotiation and speeds up the buyer's review.",
+        items: ["Buy-side financial due diligence","Vendor preparation before a sale","Review of a partner before a joint venture","Independent review of a business plan"]
+      },
+      {
+        title: "What we review in a Moroccan target",
+        text: "The work is based on the accounts, the tax returns and the management data of the company. We compare them with each other and with the bank statements, to check that reported results turn into cash and that obligations are recorded.",
+        items: ["Financial statements and general ledger","Tax returns and correspondence with the tax administration","Payroll and social declarations","Bank statements, debt and guarantees","Main customer and supplier contracts, with the legal adviser"]
+      },
+      {
+        title: "Why a local team matters for transactions in Morocco",
+        text: "Reading Moroccan accounts, tax returns and social declarations requires knowing how they are prepared in practice. Being based in Tangier, MEC works on site with the target's teams when needed and reports to foreign buyers in English or French."
       }
     ],
     process: [
@@ -940,7 +999,9 @@ export const intlLandingPages: SeoLandingPage[] = [
       { question: "What is financial due diligence?", answer: "An in-depth review of a company's accounts and financial position before a transaction: quality of earnings, cash, debt, commitments and risks. It secures the decision and the negotiation." },
       { question: "Is legal due diligence included?", answer: "MEC covers the financial, tax and social aspects. The legal side (contracts, ownership, litigation, deeds) is handled by the relevant lawyer or notary, with whom we coordinate the timeline and findings." },
       { question: "How long does due diligence take?", answer: "It depends on the scope, the size of the target and data availability. Precise scoping at the start allows a realistic timeline." },
-      { question: "Do you support foreign buyers?", answer: "Yes, in particular European companies acquiring or investing in a company in Morocco, with a report suited to their reporting requirements." }
+      { question: "Do you support foreign buyers?", answer: "Yes, in particular European companies acquiring or investing in a company in Morocco, with a report suited to their reporting requirements." },
+      { question: "What documents are needed to start a due diligence in Morocco?", answer: "Usually the last financial statements and tax returns, the general ledger, bank statements, payroll records and the main contracts. The list is adjusted to the scope agreed at the start." },
+      { question: "Can you work with the buyer's own advisers abroad?", answer: "Yes. We can coordinate with lawyers, auditors and advisers based in Europe and share findings in a format they can integrate into their own work." }
     ],
     relatedServices: [],
     keywords: ["transaction advisory Morocco", "due diligence Morocco", "financial due diligence Morocco", "acquisition Morocco company", "M&A advisory Morocco"]
