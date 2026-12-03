@@ -4,9 +4,9 @@ import { Icon } from "@/components/icons/Icon";
 import { tr } from "@/lib/i18n-server";
 
 const points = [
-  "Structuration financière et administrative des projets transfrontaliers.",
-  "Lecture combinée des contraintes marocaines, européennes et sectorielles.",
-  "Accompagnement discret des dirigeants, investisseurs et filiales."
+  "Comptabilité, fiscalité et gestion des entreprises installées au Maroc.",
+  "Création et implantation pour les entrepreneurs marocains, les MRE et les investisseurs étrangers.",
+  "Accompagnement discret des dirigeants, investisseurs et filiales de groupes internationaux."
 ];
 
 export function MoroccoEuropePositioning() {
@@ -14,10 +14,10 @@ export function MoroccoEuropePositioning() {
     <section className="section morocco-europe-section">
       <div className="container split">
         <div className="reveal">
-          <p className="eyebrow">{tr("Positionnement international")}</p>
-          <h2>{tr("Le pont stratégique entre le Maroc et l’Europe.")}</h2>
+          <p className="eyebrow">{tr("Local et international")}</p>
+          <h2>{tr("Au service des entreprises au Maroc et à l’international.")}</h2>
           <p className="lead" style={{ marginTop: 14 }}>
-            {tr("MEC aide les entreprises à transformer la complexité transfrontalière en décisions structurées : finance, audit, comptabilité, fiscalité opérationnelle et coordination des partenaires.")}
+            {tr("Des entreprises marocaines aux groupes étrangers, MEC transforme les obligations comptables, fiscales et financières en décisions claires : finance, audit, comptabilité, fiscalité et coordination des partenaires.")}
           </p>
           <ul className="positioning-list">
             {points.map((point) => (
