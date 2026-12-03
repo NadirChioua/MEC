@@ -5,8 +5,8 @@ import { tr } from "@/lib/i18n-server";
 const reasons = [
   {
     icon: "globe",
-    title: "Expertise réglementaire marocaine",
-    text: "Fiscalité et comptabilité marocaines, reporting aux normes internationales."
+    title: "Double expertise réglementaire",
+    text: "Normes IFRS, droit fiscal marocain et européen."
   },
   {
     icon: "strategy",
@@ -31,8 +31,8 @@ export function WhyChooseUs() {
       <div className="container">
         <SectionTitle
           eyebrow="Pourquoi nous choisir"
-          title="Une expertise locale, une ouverture internationale"
-          text="Ancrés à Tanger, nous maîtrisons la réglementation marocaine et accompagnons aussi bien les entreprises locales que les projets venus de l’étranger."
+          title="Une expertise bi-continentale unique"
+          text="Avec une présence au Maroc et en Europe, nous maîtrisons les environnements réglementaires des deux côtés de la Méditerranée."
         />
         <div className="grid four" style={{ marginTop: 36 }}>
           {reasons.map((reason) => (

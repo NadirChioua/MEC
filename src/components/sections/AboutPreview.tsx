@@ -27,8 +27,8 @@ export function AboutPreview() {
         <div className="reveal">
           <SectionTitle
             eyebrow="À propos de MEC"
-            title="Un cabinet marocain ouvert sur l’international"
-            text="Basés à Tanger, nous accompagnons au quotidien les entrepreneurs, TPE, PME et dirigeants marocains, avec la même exigence que pour les groupes et investisseurs étrangers."
+            title="Votre partenaire stratégique pour réussir au Maroc"
+            text="Morocco Europe Consulting accompagne les entreprises marocaines et internationales dans leur création, leur développement et leur transformation. Nous mettons notre expertise au service des dirigeants en les accompagnant dans la comptabilité, la gestion administrative, les obligations fiscales et juridiques, ainsi que dans l’optimisation de leur organisation et de leurs performances."
           />
           <p className="lead" style={{ marginTop: 14 }}>
             {tr(PARA_FOREIGN)}

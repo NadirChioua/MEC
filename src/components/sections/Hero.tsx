@@ -44,8 +44,8 @@ export function Hero() {
             </div>
             <div className="hero-point reveal">
               <Icon name="globe" />
-              <strong>{tr("Local & international")}</strong>
-              <span>{tr("Entreprises marocaines et projets venus de l’étranger.")}</span>
+              <strong>{tr("Maroc-Europe")}</strong>
+              <span>{tr("Une lecture internationale de vos décisions.")}</span>
             </div>
           </div>
         </div>
