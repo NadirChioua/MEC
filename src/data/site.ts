@@ -3,7 +3,7 @@ export const siteConfig = {
   shortName: "MEC",
   tagline: "Conseil financier et stratégie Maroc-Europe.",
   description:
-    "Cabinet de conseil financier et comptable à Tanger. MEC accompagne les entreprises en finance, fiscalité, audit, pilotage et implantation entre le Maroc et l'Europe.",
+    "Cabinet de conseil financier et comptable à Tanger : finance, fiscalité, audit, pilotage et implantation d'entreprise entre le Maroc et l'Europe.",
   url: "https://www.mecfinance.ma",
   locale: "fr_MA",
   contact: {

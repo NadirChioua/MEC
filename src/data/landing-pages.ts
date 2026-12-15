@@ -106,7 +106,7 @@ export const seoLandingPages: SeoLandingPage[] = [
     eyebrow: "Développement Maroc-Europe",
     title: "Implantation d’une entreprise étrangère au Maroc",
     description:
-      "MEC accompagne les entreprises européennes et investisseurs étrangers dans la préparation financière, fiscale, comptable et opérationnelle de leur implantation au Maroc.",
+      "Filiale, succursale ou bureau au Maroc : MEC prépare le volet financier, fiscal et comptable de votre implantation et coordonne les étapes depuis Tanger.",
     intro:
       "Une implantation réussie relie la stratégie du groupe à la réalité marocaine : structure, financement, flux, fiscalité, banque, ressources humaines et reporting. MEC aide les entreprises européennes à cadrer ces sujets et à coordonner leur mise en œuvre au Maroc.",
     imageSrc: "/images/generated/mec-morocco-europe-bridge.webp",
@@ -138,7 +138,7 @@ export const seoLandingPages: SeoLandingPage[] = [
     eyebrow: "MRE et investisseurs de la diaspora",
     title: "Créer son entreprise au Maroc quand on vit en Europe",
     description:
-      "Vous vivez en France, en Belgique, aux Pays-Bas ou en Espagne et vous voulez créer votre société au Maroc ? MEC structure le projet, documente les fonds et suit le dossier depuis Tanger.",
+      "Vous vivez en France, en Belgique ou en Espagne ? MEC structure votre société au Maroc, documente les fonds venus d’Europe et suit le dossier depuis Tanger.",
     intro:
       "Créer une entreprise au Maroc à distance pose une question simple : qui suit réellement le dossier sur place ? Morocco Europe Consulting, cabinet financier et comptable basé à Tanger, organise le projet étape par étape, documente le financement venu d’Europe et travaille avec le notaire ou l’avocat compétent lorsque le dossier nécessite un acte juridique. Vous gardez un interlocuteur dédié, du premier échange au démarrage de l’activité.",
     imageSrc: "/images/generated/mec-morocco-europe-bridge.webp",
@@ -182,7 +182,7 @@ export const seoLandingPages: SeoLandingPage[] = [
     eyebrow: "SARL et SARL AU",
     title: "Créer une SARL au Maroc : étapes et accompagnement",
     description:
-      "SARL ou SARL à associé unique : MEC vous aide à choisir la bonne structure, préparer le dossier, enchaîner les formalités dans le bon ordre et démarrer la comptabilité dès le premier mois.",
+      "SARL ou SARL AU au Maroc : MEC vous aide à choisir la structure, préparer le dossier, suivre les formalités dans l’ordre et lancer la comptabilité.",
     intro:
       "La SARL est la forme la plus utilisée par les PME et les entrepreneurs au Maroc. Elle peut compter un associé unique (SARL AU) ou plusieurs associés, dans la limite de cinquante. Depuis la loi n° 21-19 de 2019, le capital minimum n’est plus imposé : il est fixé librement par les associés. Le plus important reste l’ordre des décisions : activité, associés, gérance, capital, siège, puis formalités.",
     imageSrc: "/images/generated/mec-strategy-meeting.webp",
@@ -226,7 +226,7 @@ export const seoLandingPages: SeoLandingPage[] = [
     eyebrow: "Fiscalité des entreprises",
     title: "Conseil fiscal et déclarations d’entreprise à Tanger",
     description:
-      "TVA, impôt sur les sociétés, retenues à la source, paie et flux avec l’Europe : MEC organise le calendrier fiscal de votre entreprise à Tanger et sécurise vos déclarations.",
+      "TVA, IS, retenues à la source et flux avec l’Europe : MEC organise le calendrier fiscal de votre entreprise à Tanger et sécurise vos déclarations.",
     intro:
       "La fiscalité d’une entreprise au Maroc ne se limite pas à déclarer à temps. Le modèle commercial et le traitement fiscal doivent rester cohérents, en particulier lorsque l’entreprise facture des clients européens, reçoit des services de l’étranger ou rémunère un non-résident. MEC, cabinet basé à Tanger, organise vos échéances, prépare les déclarations et vous alerte avant les dates clés.",
     imageSrc: "/images/sections/finance-table.webp",
@@ -324,7 +324,7 @@ export const seoLandingPages: SeoLandingPage[] = [
     eyebrow: "Conseil en transaction",
     title: "Due diligence financière et conseil en transaction au Maroc",
     description:
-      "Rachat d’entreprise, prise de participation, partenariat : MEC analyse les comptes, la trésorerie, les risques fiscaux et sociaux de la cible au Maroc pour sécuriser votre décision et votre négociation.",
+      "Rachat, prise de participation ou partenariat au Maroc : MEC analyse comptes, trésorerie et risques fiscaux et sociaux de la cible avant votre décision.",
     intro:
       "Avant de racheter une société, d’entrer à son capital ou de s’associer à un partenaire marocain, il faut savoir ce que l’on achète vraiment. Morocco Europe Consulting réalise des due diligences financières centrées sur les points qui changent la décision : qualité des résultats, trésorerie, dettes, engagements, risques fiscaux et sociaux. Les aspects juridiques sont traités avec l’avocat ou le notaire compétent.",
     imageSrc: "/images/generated/mec-audit-compliance.webp",

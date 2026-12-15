@@ -17,7 +17,7 @@ export const intlLandingPages: SeoLandingPage[] = [
     eyebrow: "Oprichting en structuur",
     title: "Een bedrijf oprichten in Marokko, ook als je in Europa woont",
     description:
-      "Je wil een zaak opstarten in Marokko? MEC, advieskantoor voor financiën en boekhouding in Tanger, zet je project stap voor stap op, documenteert je geld uit Europa en volgt je dossier ter plaatse op.",
+      "Een zaak starten in Marokko vanuit België of Nederland? MEC in Tanger zet je project stap voor stap op, documenteert je geld uit Europa en volgt je dossier op.",
     intro:
       "Een vennootschap oprichten in Marokko vanuit Antwerpen, Brussel of Rotterdam roept één vraag op: wie volgt je dossier daar echt op? Morocco Europe Consulting, advieskantoor voor financiën en boekhouding in Tanger, zet je project in de juiste volgorde: activiteit, vennoten, bestuur, budget en kalender. Voor akten werken we samen met de bevoegde notaris of advocaat. Je houdt één vaste contactpersoon, van het eerste gesprek tot de opstart.",
     imageSrc: "/images/generated/mec-morocco-europe-bridge.webp",
@@ -151,7 +151,7 @@ export const intlLandingPages: SeoLandingPage[] = [
     eyebrow: "Formation and structuring",
     title: "Company formation in Morocco, structured from day one",
     description:
-      "Set up your company in Morocco with a financial, accounting, tax and administrative roadmap. MEC, based in Tangier, sequences each step and coordinates with notaries and lawyers.",
+      "Set up your company in Morocco with a clear financial, tax and accounting roadmap. MEC in Tangier sequences each step and works with notaries and lawyers.",
     intro:
       "Forming a company in Morocco means aligning business activity, shareholders, governance, funding, banking, tax and social obligations. Morocco Europe Consulting structures these decisions, prepares the timeline and works with the relevant notary or lawyer whenever a legal deed or opinion is required. Founders living abroad keep one dedicated point of contact in Tangier.",
     imageSrc: "/images/generated/mec-strategy-meeting.webp",
@@ -312,7 +312,7 @@ export const intlLandingPages: SeoLandingPage[] = [
     eyebrow: "Creación y estructuración",
     title: "Crear una empresa en Marruecos con un método claro",
     description:
-      "Prepare la creación de su empresa en Marruecos con una hoja de ruta financiera, contable, fiscal y administrativa. MEC, en Tánger, ordena cada etapa y coordina con notarios y abogados.",
+      "Cree su empresa en Marruecos con una hoja de ruta financiera, fiscal y contable. MEC, en Tánger, ordena cada etapa y coordina con notarios y abogados.",
     intro:
       "Crear una empresa en Marruecos exige alinear actividad, socios, gobernanza, financiación, banco, fiscalidad y obligaciones sociales. Morocco Europe Consulting estructura estas decisiones, prepara el calendario y trabaja con el notario o el abogado competente cuando el expediente requiere un acto o un dictamen jurídico. Desde Tánger, frente al Estrecho, acompañamos los proyectos que nacen en España.",
     imageSrc: "/images/generated/mec-strategy-meeting.webp",
@@ -583,7 +583,7 @@ export const intlLandingPages: SeoLandingPage[] = [
     eyebrow: "Corporate tax in Morocco",
     title: "Tax advisory and tax compliance for companies in Morocco",
     description:
-      "VAT, corporate income tax, withholding taxes, payroll and Morocco–Europe flows: MEC organises your company's tax calendar in Morocco, prepares your filings and secures cross-border invoicing.",
+      "VAT, corporate tax, withholding and Morocco–Europe flows: MEC in Tangier runs your company's tax calendar in Morocco and secures your filings.",
     intro:
       "Corporate tax in Morocco is not only about filing on time. The business model and the tax treatment must stay consistent, especially when a company invoices European clients, receives services from abroad or pays a non-resident. Morocco Europe Consulting, based in Tangier, organises your deadlines, prepares your returns and alerts you before key dates.",
     imageSrc: "/images/sections/finance-table.webp",
@@ -627,7 +627,7 @@ export const intlLandingPages: SeoLandingPage[] = [
     eyebrow: "Bedrijfsfiscaliteit in Marokko",
     title: "Fiscaal advies en aangiftes voor bedrijven in Marokko",
     description:
-      "Btw, vennootschapsbelasting, bronheffingen, lonen en stromen met Europa: MEC organiseert de fiscale kalender van je bedrijf in Marokko en zorgt voor correcte aangiftes.",
+      "Btw, vennootschapsbelasting, bronheffingen en stromen met Europa: MEC in Tanger beheert de fiscale kalender van je bedrijf in Marokko en je aangiftes.",
     intro:
       "Fiscaliteit in Marokko is meer dan op tijd aangifte doen. Het commerciële model en de fiscale behandeling moeten kloppen, zeker wanneer je bedrijf Europese klanten factureert, diensten uit het buitenland ontvangt of een niet-inwoner betaalt. Morocco Europe Consulting in Tanger plant je deadlines, bereidt je aangiftes voor en waarschuwt je vóór de belangrijke data.",
     imageSrc: "/images/sections/finance-table.webp",
@@ -671,7 +671,7 @@ export const intlLandingPages: SeoLandingPage[] = [
     eyebrow: "Fiscalidad de empresas en Marruecos",
     title: "Asesoría fiscal y declaraciones para empresas en Marruecos",
     description:
-      "IVA, impuesto sobre sociedades, retenciones, nóminas y flujos con Europa: MEC organiza el calendario fiscal de su empresa en Marruecos y asegura sus declaraciones.",
+      "IVA, impuesto de sociedades, retenciones y flujos con Europa: MEC, en Tánger, organiza el calendario fiscal de su empresa en Marruecos y sus declaraciones.",
     intro:
       "La fiscalidad de una empresa en Marruecos no se limita a declarar a tiempo. El modelo comercial y el tratamiento fiscal deben ser coherentes, sobre todo cuando la empresa factura a clientes europeos, recibe servicios del extranjero o paga a un no residente. Morocco Europe Consulting, con sede en Tánger, organiza sus plazos, prepara sus declaraciones y le avisa antes de las fechas clave.",
     imageSrc: "/images/sections/finance-table.webp",
@@ -715,7 +715,7 @@ export const intlLandingPages: SeoLandingPage[] = [
     eyebrow: "جبايات المقاولات في المغرب",
     title: "الاستشارة الجبائية والتصريحات الضريبية للمقاولات في المغرب",
     description:
-      "الضريبة على القيمة المضافة، الضريبة على الشركات، الاقتطاعات من المنبع، الأجور والتدفقات مع أوروبا: ينظّم MEC الجدول الجبائي لمقاولتكم في المغرب ويؤمّن تصريحاتكم.",
+      "الضريبة على القيمة المضافة، الضريبة على الشركات، الاقتطاع من المنبع والتدفقات مع أوروبا: ينظّم مكتب MEC بطنجة الجدول الجبائي لمقاولتكم ويؤمّن تصريحاتكم.",
     intro:
       "لا تقتصر جبايات المقاولة في المغرب على التصريح في الآجال. فيجب أن يظل النموذج التجاري منسجمًا مع المعالجة الجبائية، خاصة عندما تفوتر المقاولة لزبناء أوروبيين أو تتلقى خدمات من الخارج أو تؤدي لغير مقيم. ينظّم مكتب Morocco Europe Consulting بطنجة آجالكم ويُعدّ تصريحاتكم وينبّهكم قبل التواريخ المهمة.",
     imageSrc: "/images/sections/finance-table.webp",
@@ -865,7 +865,7 @@ export const intlLandingPages: SeoLandingPage[] = [
     eyebrow: "Representante fiscal",
     title: "Representación fiscal en Marruecos para empresas extranjeras",
     description:
-      "¿Su empresa extranjera realiza operaciones sujetas a impuestos en Marruecos sin estar establecida allí? MEC, en Tánger, analiza sus obligaciones y actúa como su representante fiscal: IVA, declaraciones, pagos y relación con la administración tributaria.",
+      "¿Empresa extranjera con operaciones sujetas a impuestos en Marruecos? MEC, en Tánger, revisa sus obligaciones y actúa como su representante fiscal.",
     intro:
       "Una empresa extranjera puede facturar a clientes marroquíes, prestar un servicio en Marruecos o ejecutar allí un contrato sin crear una sociedad local. La normativa fiscal marroquí puede exigir entonces la designación de un representante fiscal domiciliado en Marruecos, en particular para el IVA. Morocco Europe Consulting comprueba primero si su situación lo requiere y después se ocupa de los trámites, las declaraciones y el seguimiento, con un interlocutor dedicado en Tánger.",
     imageSrc: "/images/sections/finance-table.webp",
@@ -910,7 +910,7 @@ export const intlLandingPages: SeoLandingPage[] = [
     eyebrow: "التمثيل الجبائي",
     title: "التمثيل الجبائي في المغرب للشركات الأجنبية",
     description:
-      "هل تقوم شركتكم الأجنبية بعمليات خاضعة للضريبة في المغرب دون أن تكون مستقرة فيه؟ يحلّل مكتب MEC بطنجة التزاماتكم ويتولى تمثيلكم الجبائي: الضريبة على القيمة المضافة، والتصريحات، والأداءات، والتواصل مع الإدارة الجبائية.",
+      "شركة أجنبية تقوم بعمليات خاضعة للضريبة في المغرب؟ يدرس مكتب MEC بطنجة التزاماتكم ويتولى تمثيلكم الجبائي في الضريبة على القيمة المضافة والتصريحات.",
     intro:
       "يمكن لشركة أجنبية أن تفوتر لزبناء مغاربة أو تقدّم خدمة في المغرب أو تنفّذ فيه عقدًا دون تأسيس شركة محلية. وقد تفرض القواعد الجبائية المغربية حينها تعيين ممثل جبائي مقيم في المغرب، خاصة بالنسبة للضريبة على القيمة المضافة. يتحقق مكتب Morocco Europe Consulting أولًا مما إذا كانت وضعيتكم تستلزم ذلك، ثم يتولى الإجراءات والتصريحات والتتبّع، مع مخاطَب مخصّص في طنجة.",
     imageSrc: "/images/sections/finance-table.webp",
@@ -1018,7 +1018,7 @@ export const intlLandingPages: SeoLandingPage[] = [
     eyebrow: "Transactieadvies",
     title: "Financiële due diligence en transactieadvies in Marokko",
     description:
-      "Overname, participatie of partnership: MEC analyseert de rekeningen, de thesaurie en de fiscale en sociale risico's van het doelbedrijf in Marokko om je beslissing en onderhandeling te beveiligen.",
+      "Overname, participatie of partnership in Marokko: MEC analyseert rekeningen, thesaurie en fiscale en sociale risico's van het doelbedrijf vóór je beslissing.",
     intro:
       "Voor je een bedrijf overneemt, instapt in het kapitaal of samenwerkt met een Marokkaanse partner, moet je weten wat je echt koopt. Morocco Europe Consulting voert financiële due diligences uit, gericht op wat de beslissing verandert: kwaliteit van de resultaten, thesaurie, schulden, verplichtingen, fiscale en sociale risico's. Juridische aspecten worden behandeld met de bevoegde advocaat of notaris.",
     imageSrc: "/images/generated/mec-audit-compliance.webp",
@@ -1063,7 +1063,7 @@ export const intlLandingPages: SeoLandingPage[] = [
     eyebrow: "Asesoría en transacciones",
     title: "Due diligence financiera y asesoría en transacciones en Marruecos",
     description:
-      "Compra de empresa, toma de participación o alianza: MEC analiza las cuentas, la tesorería y los riesgos fiscales y sociales de la sociedad objetivo en Marruecos para asegurar su decisión y su negociación.",
+      "Compra, participación o alianza en Marruecos: MEC analiza cuentas, tesorería y riesgos fiscales y sociales de la empresa objetivo antes de su decisión.",
     intro:
       "Antes de comprar una sociedad, entrar en su capital o asociarse con un socio marroquí, hay que saber qué se compra realmente. Morocco Europe Consulting realiza due diligences financieras centradas en lo que cambia la decisión: calidad de los resultados, tesorería, deuda, compromisos y riesgos fiscales y sociales. Los aspectos jurídicos se tratan con el abogado o el notario competente.",
     imageSrc: "/images/generated/mec-audit-compliance.webp",
@@ -1154,7 +1154,7 @@ export const intlLandingPages: SeoLandingPage[] = [
     eyebrow: "Marokkanen in België en Nederland",
     title: "Investeren en ondernemen in Marokko als je in België of Nederland woont",
     description:
-      "Je woont in Antwerpen, Brussel, Rotterdam of Amsterdam en wil een zaak starten in Marokko? MEC in Tanger zet je project stap voor stap op, documenteert je geld uit Europa en volgt je dossier ter plaatse op.",
+      "Woon je in België of Nederland en wil je een zaak starten in Marokko? MEC in Tanger zet je project op, documenteert je geld en volgt je dossier ter plaatse.",
     intro:
       "Een bedrijf starten in Marokko terwijl je in Europa woont, roept één vraag op: wie volgt mijn dossier daar echt op? Morocco Europe Consulting (MEC), een boekhoud- en financieel adviesbureau in Tanger, organiseert je project stap voor stap, documenteert de financiering die uit België of Nederland komt en werkt samen met de bevoegde notaris of advocaat wanneer er een akte nodig is. Je houdt één vaste contactpersoon, van het eerste gesprek tot de opstart.",
     imageSrc: "/images/generated/mec-morocco-europe-bridge.webp",
@@ -1199,7 +1199,7 @@ export const intlLandingPages: SeoLandingPage[] = [
     eyebrow: "Founders living abroad",
     title: "Starting a business in Morocco while living abroad",
     description:
-      "Living in Europe, the UK or elsewhere and planning a company in Morocco? MEC, based in Tangier, structures the project, documents funds sent from abroad and follows your file on the ground.",
+      "Living in Europe or the UK and planning a company in Morocco? MEC in Tangier structures the project, documents funds sent home and follows your file locally.",
     intro:
       "Setting up a company in Morocco from a distance raises one question: who really follows the file on site? Morocco Europe Consulting (MEC), an accounting and financial advisory firm in Tangier, organises the project step by step, documents funding coming from abroad and works with the relevant notary or lawyer when a legal deed is required. You keep one dedicated contact, from the first call to launch.",
     imageSrc: "/images/generated/mec-morocco-europe-bridge.webp",
@@ -1244,7 +1244,7 @@ export const intlLandingPages: SeoLandingPage[] = [
     eyebrow: "Marroquíes residentes en España",
     title: "Invertir y emprender en Marruecos viviendo en España",
     description:
-      "¿Vive en España y quiere crear su empresa en Marruecos? MEC, en Tánger, estructura el proyecto, documenta los fondos enviados desde Europa y sigue su expediente sobre el terreno.",
+      "¿Vive en España y quiere crear su empresa en Marruecos? MEC, en Tánger, estructura el proyecto, documenta los fondos enviados y sigue su expediente.",
     intro:
       "Crear una empresa en Marruecos a distancia plantea una pregunta sencilla: ¿quién sigue realmente el expediente allí? Morocco Europe Consulting (MEC), asesoría contable y financiera en Tánger, organiza el proyecto paso a paso, documenta la financiación procedente de España y trabaja con el notario o el abogado competente cuando se necesita un acto jurídico. Usted conserva un interlocutor dedicado, desde la primera conversación hasta el arranque.",
     imageSrc: "/images/generated/mec-morocco-europe-bridge.webp",
@@ -1289,7 +1289,7 @@ export const intlLandingPages: SeoLandingPage[] = [
     eyebrow: "مغاربة العالم",
     title: "الاستثمار وتأسيس شركة في المغرب للمغاربة المقيمين بالخارج",
     description:
-      "تقيم في فرنسا أو بلجيكا أو هولندا أو إسبانيا وتريد تأسيس شركتك في المغرب؟ يهيكل مكتب MEC بطنجة مشروعك ويوثّق الأموال القادمة من أوروبا ويتابع ملفك في عين المكان.",
+      "تقيم في أوروبا وتريد تأسيس شركتك في المغرب؟ يهيكل مكتب MEC بطنجة مشروعك خطوة بخطوة، ويوثّق الأموال القادمة من الخارج، ويتابع ملفك في عين المكان.",
     intro:
       "تأسيس مقاولة في المغرب عن بُعد يطرح سؤالًا بسيطًا: من يتابع الملف فعلًا في عين المكان؟ ينظّم مكتب Morocco Europe Consulting (MEC)، وهو مكتب محاسبة واستشارة مالية بطنجة، مشروعكم خطوة بخطوة، ويوثّق التمويل القادم من أوروبا، ويعمل مع الموثق أو المحامي المختص عندما يتطلب الملف عقدًا قانونيًا. وتحتفظون بمخاطَب واحد مخصّص، من أول اتصال إلى انطلاق النشاط.",
     imageSrc: "/images/generated/mec-morocco-europe-bridge.webp",
