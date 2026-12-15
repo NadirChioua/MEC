@@ -50,8 +50,8 @@ export function LandingView({ page }: { page: SeoLandingPage }) {
     }
   ];
 
-  // translated pages link to their siblings in the same language (no French-only service pages)
-  const siblings = isFr ? [] : landingPagesFor(lang).filter((other) => other !== page);
+  // every landing page links to its siblings in the same language; French pages also link to their services
+  const siblings = landingPagesFor(lang).filter((other) => other !== page);
 
   const body = (
     <>
@@ -124,9 +124,10 @@ export function LandingView({ page }: { page: SeoLandingPage }) {
                   const service = getService(slug);
                   return service ? <Link className="card service-card" href={`/services/${service.slug}`} key={service.slug}><h3>{service.title}</h3><p>{service.description}</p><span className="card-link">{t.discover} <Icon name="arrow" /></span></Link> : null;
                 })
-              : siblings.map((other) => (
-                  <Link className="card service-card" href={landingPath(other)} key={other.slug}><h3>{other.title}</h3><p>{other.description}</p><span className="card-link">{t.discover} <Icon name="arrow" /></span></Link>
-                ))}
+              : null}
+            {siblings.map((other) => (
+              <Link className="card service-card" href={landingPath(other)} key={other.slug}><h3>{other.title}</h3><p>{other.description}</p><span className="card-link">{t.discover} <Icon name="arrow" /></span></Link>
+            ))}
           </div>
           {Object.keys(alternates).length ? (
             <p className="landing-languages" translate="no">

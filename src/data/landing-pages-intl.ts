@@ -102,7 +102,7 @@ export const intlLandingPages: SeoLandingPage[] = [
     group: "comptable",
     locale: "nl",
     seoTitle: "Boekhouder in Tanger: boekhouding, fiscaliteit en lonen | MEC",
-    eyebrow: "Boekhouding en sturing in Tanger",
+    eyebrow: "Boekhouder in Tanger",
     title: "Boekhoudkantoor in Tanger voor bedrijven en investeerders",
     description:
       "MEC begeleidt bedrijven in Tanger met boekhouding, fiscaliteit, rapportering, loonadministratie, dashboards en financiële sturing.",
@@ -402,7 +402,7 @@ export const intlLandingPages: SeoLandingPage[] = [
     group: "comptable",
     locale: "es",
     seoTitle: "Asesoría contable y fiscal en Tánger para empresas | MEC",
-    eyebrow: "Contabilidad y control en Tánger",
+    eyebrow: "Asesoría contable en Tánger",
     title: "Asesoría contable en Tánger para empresas e inversores",
     description:
       "MEC acompaña a las empresas en Tánger en contabilidad, fiscalidad, reporting, nóminas, cuadros de mando y control financiero.",
@@ -535,7 +535,7 @@ export const intlLandingPages: SeoLandingPage[] = [
     group: "comptable",
     locale: "ar",
     seoTitle: "مكتب محاسبة في طنجة: محاسبة وجبايات وأجور | MEC",
-    eyebrow: "المحاسبة والتدبير في طنجة",
+    eyebrow: "مكتب محاسبة في طنجة",
     title: "مكتب محاسبة في طنجة للشركات والمستثمرين",
     description:
       "يواكب MEC الشركات في طنجة في مسك المحاسبة والجبايات والتقارير والأجور ولوحات القيادة والتدبير المالي.",
@@ -817,7 +817,7 @@ export const intlLandingPages: SeoLandingPage[] = [
     group: "representation",
     locale: "nl",
     seoTitle: "Fiscale vertegenwoordiging in Marokko | MEC Tanger",
-    eyebrow: "Niet-ingezeten bedrijven",
+    eyebrow: "Fiscale vertegenwoordiging",
     title: "Fiscale vertegenwoordiging in Marokko voor buitenlandse bedrijven",
     description:
       "Buitenlands bedrijf met belastbare verrichtingen in Marokko? MEC in Tanger bekijkt je verplichtingen en treedt op als fiscaal vertegenwoordiger voor btw.",
@@ -862,7 +862,7 @@ export const intlLandingPages: SeoLandingPage[] = [
     group: "representation",
     locale: "es",
     seoTitle: "Representante fiscal en Marruecos para empresas no residentes | MEC",
-    eyebrow: "Empresas no residentes",
+    eyebrow: "Representante fiscal",
     title: "Representación fiscal en Marruecos para empresas extranjeras",
     description:
       "¿Su empresa extranjera realiza operaciones sujetas a impuestos en Marruecos sin estar establecida allí? MEC, en Tánger, analiza sus obligaciones y actúa como su representante fiscal: IVA, declaraciones, pagos y relación con la administración tributaria.",
@@ -907,7 +907,7 @@ export const intlLandingPages: SeoLandingPage[] = [
     group: "representation",
     locale: "ar",
     seoTitle: "التمثيل الجبائي في المغرب للشركات غير المقيمة | MEC طنجة",
-    eyebrow: "الشركات غير المقيمة",
+    eyebrow: "التمثيل الجبائي",
     title: "التمثيل الجبائي في المغرب للشركات الأجنبية",
     description:
       "هل تقوم شركتكم الأجنبية بعمليات خاضعة للضريبة في المغرب دون أن تكون مستقرة فيه؟ يحلّل مكتب MEC بطنجة التزاماتكم ويتولى تمثيلكم الجبائي: الضريبة على القيمة المضافة، والتصريحات، والأداءات، والتواصل مع الإدارة الجبائية.",

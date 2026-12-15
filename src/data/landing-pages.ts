@@ -28,7 +28,7 @@ export const seoLandingPages: SeoLandingPage[] = [
     slug: "cabinet-comptable-tanger",
     group: "comptable",
     seoTitle: "Cabinet comptable à Tanger : comptabilité, fiscalité, paie | MEC",
-    eyebrow: "Comptabilité et pilotage à Tanger",
+    eyebrow: "Cabinet comptable à Tanger",
     title: "Cabinet comptable à Tanger pour entreprises et investisseurs",
     description:
       "MEC accompagne les entreprises à Tanger en tenue comptable, fiscalité, reporting, paie, tableaux de bord et pilotage financier.",
