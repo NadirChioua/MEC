@@ -234,15 +234,15 @@ export const intlLandingPages: SeoLandingPage[] = [
     slug: "accountant-tangier",
     group: "comptable",
     locale: "en",
-    seoTitle: "Accounting & Bookkeeping Services in Morocco | MEC Tangier",
-    eyebrow: "Accounting and control in Tangier",
-    title: "Accounting and bookkeeping services in Morocco, from Tangier",
+    seoTitle: "Accounting & Bookkeeping Company in Morocco | MEC Tangier",
+    eyebrow: "Accounting and bookkeeping",
+    title: "Accounting and bookkeeping company in Morocco, based in Tangier",
     description:
-      "Accounting company in Morocco based in Tangier: bookkeeping, annual accounts, tax filings, payroll and reporting for SMEs, foreign subsidiaries and investors.",
+      "Accounting and bookkeeping company in Morocco, based in Tangier: bookkeeping, annual accounts, VAT and tax filings, payroll and reporting for foreign companies.",
     intro:
-      "Morocco Europe Consulting helps managers, SMEs, subsidiaries and investors make their accounts reliable, meet their deadlines and turn their figures into decisions. Our Tangier-based team handles accounting, tax and financial follow-up with a clear and confidential approach.",
+      "Morocco Europe Consulting is an accounting and bookkeeping company for businesses operating in Morocco. From our office in Tangier, we keep the books under the Moroccan standard (CGNC), file VAT and corporate tax, run payroll and send management reporting in English or French, for SMEs, subsidiaries of foreign groups and investors anywhere in Morocco. You can work with us entirely remotely, with one dedicated contact.",
     imageSrc: "/images/sections/finance-table.webp",
-    imageAlt: "Accounting firm in Tangier handling company finances",
+    imageAlt: "Accounting and bookkeeping company in Morocco reviewing financial statements",
     outcomes: ["Accounts and deadlines under control", "Readable reporting for management", "Local point of contact in Tangier", "Morocco–Europe coordination"],
     sections: [
       {
