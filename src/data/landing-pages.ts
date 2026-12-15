@@ -265,46 +265,57 @@ export const seoLandingPages: SeoLandingPage[] = [
   {
     slug: "representation-fiscale-maroc",
     group: "representation",
-    seoTitle: "Représentation fiscale au Maroc pour entreprises non résidentes | MEC",
-    eyebrow: "Entreprises non résidentes",
+    seoTitle: "Représentation fiscale au Maroc : représentant TVA | MEC",
+    eyebrow: "Représentation fiscale",
     title: "Représentation fiscale au Maroc pour les entreprises étrangères",
     description:
-      "Votre société étrangère réalise des opérations imposables au Maroc sans y être établie ? MEC, cabinet basé à Tanger, analyse vos obligations et assure votre représentation fiscale : TVA, déclarations, paiements et échanges avec l’administration.",
+      "Société étrangère avec des opérations taxables au Maroc ? MEC, à Tanger, vérifie vos obligations et assure votre représentation fiscale (TVA, déclarations).",
     intro:
-      "Une entreprise étrangère peut facturer des clients au Maroc, y réaliser une prestation ou y exécuter un contrat sans y créer de société. La réglementation fiscale marocaine peut alors exiger la désignation d’un représentant fiscal domicilié au Maroc, notamment pour la TVA. Morocco Europe Consulting vérifie d’abord si votre situation l’impose, puis prend en charge les démarches, les déclarations et le suivi, avec un interlocuteur dédié à Tanger.",
+      "Une entreprise étrangère qui réalise au Maroc des opérations soumises à la TVA, sans y avoir d’établissement, peut être tenue de désigner un représentant fiscal domicilié au Maroc et accrédité auprès de l’administration fiscale. Ce représentant dépose les déclarations et paie la taxe pour son compte. Morocco Europe Consulting, cabinet basé à Tanger, vérifie d’abord si votre activité est concernée, puis assure la représentation avec un interlocuteur unique.",
     imageSrc: "/images/sections/finance-table.webp",
     imageAlt: "Représentation fiscale d’une entreprise étrangère au Maroc",
-    outcomes: ["Obligations analysées avant d’agir", "Un représentant domicilié au Maroc", "Déclarations et paiements suivis", "Un interlocuteur unique à Tanger"],
+    outcomes: ["Obligation vérifiée avant toute démarche", "Un représentant domicilié au Maroc", "TVA déclarée et payée dans les délais", "Un interlocuteur unique à Tanger"],
     sections: [
       {
-        title: "Savoir si vous devez désigner un représentant fiscal",
-        text: "Tout dépend de la nature de vos opérations au Maroc, de vos clients, de la durée de la mission et de l’existence ou non d’un établissement stable. Nous analysons vos contrats et vos flux, puis nous vous indiquons clairement les obligations qui s’appliquent, y compris les conséquences d’une absence de représentant (par exemple une TVA ou une retenue à la charge de votre client marocain).",
-        items: ["Nature des opérations réalisées au Maroc", "Clients et lieu d’exécution", "Risque d’établissement stable", "Conventions fiscales applicables"]
+        title: "Qui doit désigner un représentant fiscal au Maroc ?",
+        text: "La question se pose dès qu’une entreprise sans établissement au Maroc facture des opérations imposables à des clients marocains : prestations de services, travaux, installations, licences ou conseil. Le lieu d’exécution, la nature du client, la durée de la mission et les conventions fiscales entre le Maroc et votre pays changent la réponse. Nous partons de vos contrats et de vos factures pour vous dire, par écrit, ce qui s’applique.",
+        items: ["Prestataire étranger qui facture un client marocain", "Entreprise européenne qui exécute un chantier ou une installation au Maroc", "Éditeur de logiciel ou cabinet de conseil sans structure locale", "Société qui prépare une future implantation au Maroc"]
       },
       {
-        title: "Une représentation fiscale prise en charge de bout en bout",
-        text: "Lorsque la représentation est nécessaire, MEC prépare le dossier auprès de l’administration fiscale, tient le calendrier, établit les déclarations de TVA, organise les paiements et conserve les justificatifs. Vous recevez un suivi régulier et êtes alerté avant chaque échéance.",
-        items: ["Dossier d’accréditation auprès de l’administration", "Déclarations et paiements de TVA", "Suivi des retenues à la source", "Archivage des pièces justificatives"]
+        title: "Ce que fait concrètement votre représentant fiscal",
+        text: "Une fois accrédité, le représentant agit pour le compte de votre entreprise auprès de l’administration fiscale marocaine. MEC tient le calendrier, prépare les déclarations de TVA, organise les paiements depuis vos comptes et conserve les justificatifs. Vous êtes prévenu avant chaque échéance et vous recevez un point régulier.",
+        items: ["Dossier d’accréditation auprès de l’administration fiscale", "Déclarations et paiements de TVA", "Suivi des retenues à la source", "Réponses aux demandes de l’administration", "Archivage des pièces justificatives"]
       },
       {
-        title: "Préparer la suite : mission ponctuelle ou implantation",
-        text: "Si votre activité au Maroc se développe, la question d’une filiale, d’une succursale ou d’un partenaire local se pose. Nous comparons les scénarios avec vous et coordonnons, lorsque c’est nécessaire, avec le notaire ou l’avocat compétent."
-      }
+        title: "Que se passe-t-il sans représentant ?",
+        text: "Sans représentant, votre entreprise perd la maîtrise de sa TVA au Maroc : une TVA ou une retenue peut être mise à la charge de votre client marocain, ce qui complique la négociation des prix et la facturation. Une mission qui dure ou qui se répète peut aussi faire naître un établissement stable, avec d’autres obligations. Mieux vaut le savoir avant de signer le contrat."
+      },
+      {
+        title: "Représentation fiscale, succursale ou filiale ?",
+        text: "La représentation fiscale convient à une activité ponctuelle ou limitée. Dès que l’activité devient régulière, avec du personnel, des locaux ou des contrats récurrents, une succursale ou une filiale peut devenir plus adaptée. Nous comparons les trois options sur les plans fiscal, comptable et pratique, puis nous coordonnons avec le notaire ou l’avocat si une structure doit être créée.",
+        items: ["Représentation fiscale : mission ponctuelle, pas de structure locale", "Succursale : présence durable rattachée à la maison mère", "Filiale : société de droit marocain avec sa propre comptabilité"]
+      },
+      {
+        title: "Documents à préparer",
+        text: "Pour vérifier l’obligation : vos contrats ou bons de commande, les factures émises ou prévues et une description des travaux réalisés au Maroc avec leur durée. Pour la désignation : les documents d’immatriculation de la société et l’identité de son représentant légal."
+      },
     ],
     process: [
-      { title: "Analyse", text: "Contrats, flux, clients et obligations au Maroc." },
-      { title: "Désignation", text: "Dossier de représentation et formalités." },
-      { title: "Déclarations", text: "TVA, paiements et calendrier fiscal." },
-      { title: "Suivi", text: "Reporting, alertes et évolution de l’activité." }
+      { title: "Analyse", text: "Contrats, factures, clients et lieu d’exécution au Maroc." },
+      { title: "Accréditation", text: "Dossier du représentant auprès de l’administration fiscale." },
+      { title: "Déclarations", text: "TVA, paiements et calendrier partagé." },
+      { title: "Suivi", text: "Alertes, réponses à l’administration et évolution de l’activité." }
     ],
     faq: [
-      { question: "Qu’est-ce qu’un représentant fiscal au Maroc ?", answer: "C’est une personne domiciliée au Maroc, désignée par une entreprise non résidente pour remplir en son nom certaines obligations fiscales, notamment en matière de TVA : déclarations, paiements et échanges avec l’administration." },
-      { question: "Mon entreprise étrangère doit-elle désigner un représentant fiscal ?", answer: "Cela dépend de vos opérations, de vos clients et de votre présence au Maroc. MEC analyse votre situation au cas par cas avant toute démarche ; les règles applicables sont confirmées selon votre dossier." },
-      { question: "Faut-il créer une société au Maroc ?", answer: "Pas nécessairement. Une mission ponctuelle peut être réalisée sans société locale. Si l’activité devient durable, nous comparons avec vous les options : filiale, succursale ou partenariat." },
-      { question: "Peut-on travailler entièrement à distance ?", answer: "Oui, l’essentiel du suivi se fait à distance. Notre équipe vous reçoit aussi sur rendez-vous au centre de Tanger." }
+      { question: "Qu’est-ce qu’un représentant fiscal au Maroc ?", answer: "C’est une personne ou une société domiciliée au Maroc, accréditée auprès de l’administration fiscale pour remplir les obligations fiscales d’une entreprise non résidente, notamment les déclarations et paiements de TVA." },
+      { question: "Mon entreprise étrangère doit-elle désigner un représentant fiscal ?", answer: "Si elle réalise au Maroc des opérations soumises à la TVA sans y avoir d’établissement, elle peut être tenue d’en désigner un. MEC vérifie votre situation à partir de vos contrats avant toute démarche." },
+      { question: "Que se passe-t-il si je n’en désigne pas ?", answer: "Une TVA ou une retenue peut alors être mise à la charge de votre client marocain, et vous perdez la maîtrise de vos déclarations. Le risque d’établissement stable doit aussi être vérifié." },
+      { question: "La représentation fiscale crée-t-elle un établissement au Maroc ?", answer: "Non. Elle sert à remplir des obligations fiscales. L’existence d’un établissement stable dépend de votre activité réelle au Maroc et s’analyse à part." },
+      { question: "Faut-il créer une société au Maroc ?", answer: "Pas pour une mission ponctuelle. Si l’activité devient durable, nous comparons avec vous la succursale, la filiale ou le partenariat." },
+      { question: "Peut-on tout gérer à distance ?", answer: "Oui. Les documents s’échangent en ligne et les points se font en visioconférence. Notre équipe vous reçoit aussi sur rendez-vous à Tanger." }
     ],
     relatedServices: ["implantation-internationale", "commerce-maroc-europe", "comptabilite"],
-    keywords: ["représentation fiscale Maroc", "représentant fiscal Maroc", "entreprise non résidente Maroc TVA", "fiscal representative Morocco", "TVA non résident Maroc"]
+    keywords: ["représentation fiscale Maroc", "représentant fiscal Maroc", "entreprise non résidente Maroc TVA", "TVA non résident Maroc", "représentant TVA Maroc"]
   },
   {
     slug: "due-diligence-maroc",

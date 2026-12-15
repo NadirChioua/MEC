@@ -756,67 +756,71 @@ export const intlLandingPages: SeoLandingPage[] = [
     slug: "fiscal-representation-morocco",
     group: "representation",
     locale: "en",
-    seoTitle: "Fiscal Representation in Morocco for Non-Resident Companies | MEC",
-    eyebrow: "Non-resident companies",
+    seoTitle: "Fiscal Representation in Morocco: VAT Representative | MEC",
+    eyebrow: "Fiscal representation",
     title: "Fiscal representation in Morocco for foreign companies",
     description:
-      "Does your foreign company carry out taxable operations in Morocco without being established there? MEC, based in Tangier, reviews your obligations and acts as your fiscal representative: VAT, returns, payments and contact with the tax administration.",
+      "Foreign company with taxable operations in Morocco? MEC in Tangier checks your obligations and acts as your fiscal representative for VAT and returns.",
     intro:
-      "A foreign company can invoice Moroccan clients, deliver a service in Morocco or perform a contract there without setting up a local company. Moroccan tax rules may then require it to appoint a fiscal representative domiciled in Morocco, in particular for VAT. Morocco Europe Consulting first checks whether your situation requires it, then handles the formalities, filings and follow-up, with one dedicated contact in Tangier.",
+      "A foreign company that makes VAT-taxable supplies in Morocco without a local establishment may be required to appoint a tax representative domiciled in Morocco and accredited with the tax administration. The representative files and pays VAT on the company's behalf. Morocco Europe Consulting, based in Tangier, first confirms whether your business is in scope, then acts as your fiscal representative with one dedicated contact.",
     imageSrc: "/images/sections/finance-table.webp",
     imageAlt: "Fiscal representation of a foreign company in Morocco",
-    outcomes: ["Obligations reviewed before acting", "A representative domiciled in Morocco", "Returns and payments tracked", "One point of contact in Tangier"],
+    outcomes: ["Obligation confirmed before any step", "A representative domiciled in Morocco", "VAT filed and paid on time", "One point of contact in Tangier"],
     sections: [
       {
-        title: "Find out whether you need a fiscal representative",
-        text: "It depends on the nature of your operations in Morocco, your clients, the length of the assignment and whether you have a permanent establishment. We review your contracts and flows and tell you clearly which obligations apply, including what happens without a representative (for example VAT or withholding borne by your Moroccan client).",
-        items: ["Type of operations carried out in Morocco", "Clients and place of performance", "Permanent establishment risk", "Applicable tax treaties"]
+        title: "Who needs a fiscal representative in Morocco?",
+        text: "The question arises as soon as a company with no establishment in Morocco invoices taxable operations to Moroccan customers: services, works, installations, licences or consulting. The place of performance, the type of customer, the length of the assignment and the tax treaty between Morocco and your country all change the answer. We start from your contracts and invoices and tell you, in writing, what applies.",
+        items: ["Foreign service provider invoicing a Moroccan client", "European company performing works or an installation in Morocco", "Software or consulting firm with no local entity", "Company preparing a future establishment in Morocco"]
       },
       {
-        title: "Fiscal representation handled end to end",
-        text: "When representation is required, MEC prepares the file with the tax administration, keeps the calendar, prepares the VAT returns, organises payments and keeps the supporting documents. You get regular updates and alerts before each deadline.",
-        items: ["Accreditation file with the tax administration", "VAT returns and payments", "Withholding tax follow-up", "Document retention"]
+        title: "What your fiscal representative actually does",
+        text: "Once accredited, the representative acts for your company with the Moroccan tax administration. MEC keeps the calendar, prepares the VAT returns, organises payments from your accounts and keeps the supporting documents. You are alerted before each deadline and receive regular updates.",
+        items: ["Accreditation file with the tax administration", "VAT returns and payments", "Withholding tax follow-up", "Replies to tax administration requests", "Document retention"]
       },
       {
-        title: "Plan what comes next: one-off contract or local entity",
-        text: "If your business in Morocco grows, the question of a subsidiary, a branch or a local partner arises. We compare the scenarios with you and coordinate, when needed, with the relevant notary or lawyer."
+        title: "Working with your finance team abroad",
+        text: "Your finance team keeps control of invoicing. Each month, MEC works from the invoices issued to Moroccan customers, prepares the VAT return and tells you the amount due and the deadline before filing. Filings and payment receipts are kept and shared with you, so your auditors in Europe can follow the Moroccan side without extra work."
       },
       {
-        title: "Typical situations we see",
-        text: "Fiscal representation questions usually come from foreign companies that invoice Moroccan clients without a local entity. The answer depends on the facts, which is why every file starts with a review.",
-        items: ["Foreign service provider working for a Moroccan client","European company performing a project or installation in Morocco","Software or consulting company invoicing Moroccan customers","Foreign company preparing a future establishment in Morocco"]
+        title: "What happens without a representative?",
+        text: "Without a representative, your company loses control of its VAT in Morocco: VAT or withholding may fall on your Moroccan customer, which complicates pricing and invoicing. A long or repeated assignment can also create a permanent establishment, with further obligations. It is better to know before signing the contract."
       },
       {
-        title: "What you need to provide",
-        text: "To assess your obligations we need the contracts or purchase orders, the invoices issued or planned, a description of the work performed in Morocco and its duration. For the appointment itself, the company's registration documents and the identity of its legal representative are required."
-      }
+        title: "Fiscal representative, branch or subsidiary?",
+        text: "Fiscal representation suits a one-off or limited activity. Once the activity becomes regular, with staff, premises or recurring contracts, a branch or a subsidiary may fit better. We compare the three options from a tax, accounting and practical angle, then coordinate with the notary or lawyer if an entity has to be set up.",
+        items: ["Fiscal representation: one-off assignment, no local entity", "Branch: lasting presence attached to the parent company", "Subsidiary: Moroccan company with its own accounts"]
+      },
+      {
+        title: "Documents you need",
+        text: "To check the obligation: your contracts or purchase orders, the invoices issued or planned and a description of the work performed in Morocco with its duration. For the appointment: the company's registration documents and the identity of its legal representative."
+      },
     ],
     process: [
-      { title: "Review", text: "Contracts, flows, clients and obligations in Morocco." },
-      { title: "Appointment", text: "Representation file and formalities." },
-      { title: "Filings", text: "VAT, payments and tax calendar." },
-      { title: "Follow-up", text: "Reporting, alerts and business changes." }
+      { title: "Review", text: "Contracts, invoices, customers and place of performance in Morocco." },
+      { title: "Accreditation", text: "Representative file with the tax administration." },
+      { title: "Filings", text: "VAT, payments and a shared calendar." },
+      { title: "Follow-up", text: "Alerts, replies to the administration and business changes." }
     ],
     faq: [
-      { question: "What is a fiscal representative in Morocco?", answer: "A person domiciled in Morocco appointed by a non-resident company to meet certain tax obligations on its behalf, in particular for VAT: returns, payments and contact with the tax administration." },
-      { question: "Does my foreign company need a fiscal representative?", answer: "It depends on your operations, your clients and your presence in Morocco. MEC reviews your situation case by case before any step; the applicable rules are confirmed for your file." },
-      { question: "Do I need to set up a company in Morocco?", answer: "Not necessarily. A one-off assignment can be performed without a local company. If the activity becomes long-term, we compare the options with you: subsidiary, branch or partnership." },
-      { question: "Can everything be handled remotely?", answer: "Yes, most of the follow-up is done remotely. Our team can also meet you by appointment in central Tangier." },
-      { question: "Is fiscal representation the same as setting up a branch?", answer: "No. A fiscal representative handles certain tax obligations for a non-resident company. A branch or a subsidiary is a permanent presence in Morocco with its own accounting and tax obligations." },
-      { question: "Who is your fiscal representation service for?", answer: "Foreign companies, mainly from Europe, that carry out operations in Morocco without a local entity and want one contact in Morocco for their tax obligations." }
+      { question: "What is a fiscal representative in Morocco?", answer: "A person or company domiciled in Morocco and accredited with the tax administration to meet the tax obligations of a non-resident company, in particular VAT returns and payments." },
+      { question: "Does my foreign company need a fiscal representative?", answer: "If it makes VAT-taxable supplies in Morocco without an establishment there, it may be required to appoint one. MEC checks your situation from your contracts before any step." },
+      { question: "What happens if I don't appoint one?", answer: "VAT or withholding may then fall on your Moroccan customer, and you lose control of your filings. The permanent establishment risk should also be checked." },
+      { question: "Does fiscal representation create a permanent establishment?", answer: "No. It is a way to meet tax obligations. Whether you have a permanent establishment depends on your actual activity in Morocco and is reviewed separately." },
+      { question: "Do I need to set up a company in Morocco?", answer: "Not for a one-off assignment. If the activity becomes long-term, we compare a branch, a subsidiary or a partnership with you." },
+      { question: "Can everything be handled remotely?", answer: "Yes. Documents are exchanged online and reviews are held by video call. Our team can also meet you by appointment in Tangier." }
     ],
     relatedServices: [],
-    keywords: ["fiscal representation Morocco", "fiscal representative Morocco", "tax representative Morocco", "non-resident company VAT Morocco", "VAT representative Morocco"]
+    keywords: ["fiscal representation Morocco", "fiscal representative Morocco", "tax representative Morocco", "VAT representative Morocco", "non-resident company VAT Morocco"]
   },
   {
     slug: "fiscale-vertegenwoordiging-marokko",
     group: "representation",
     locale: "nl",
-    seoTitle: "Fiscale vertegenwoordiging in Marokko voor buitenlandse bedrijven | MEC",
+    seoTitle: "Fiscale vertegenwoordiging in Marokko | MEC Tanger",
     eyebrow: "Niet-ingezeten bedrijven",
     title: "Fiscale vertegenwoordiging in Marokko voor buitenlandse bedrijven",
     description:
-      "Voert je buitenlands bedrijf belastbare verrichtingen uit in Marokko zonder er gevestigd te zijn? MEC in Tanger bekijkt je verplichtingen en treedt op als fiscaal vertegenwoordiger: btw, aangiftes, betalingen en contact met de belastingadministratie.",
+      "Buitenlands bedrijf met belastbare verrichtingen in Marokko? MEC in Tanger bekijkt je verplichtingen en treedt op als fiscaal vertegenwoordiger voor btw.",
     intro:
       "Een buitenlands bedrijf kan Marokkaanse klanten factureren, er een dienst leveren of er een contract uitvoeren zonder een lokale vennootschap op te richten. De Marokkaanse fiscale regels kunnen dan een fiscaal vertegenwoordiger met woonplaats in Marokko vereisen, vooral voor de btw. Morocco Europe Consulting kijkt eerst na of jouw situatie dat vraagt en neemt daarna de formaliteiten, aangiftes en opvolging op zich, met één vaste contactpersoon in Tanger.",
     imageSrc: "/images/sections/finance-table.webp",
