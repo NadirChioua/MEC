@@ -12,7 +12,7 @@ import { absoluteUrl } from "@/lib/seo";
 import { localizedMetadata } from "./pageMeta";
 
 const seoTitles: Record<string, string> = {
-  comptabilite: "Comptabilité d’entreprise à Tanger",
+  comptabilite: "Comptabilité d’entreprise : tenue et bilans",
   "conseil-financier": "Conseil financier d’entreprise au Maroc",
   "gestion-entreprise": "Conseil en gestion d’entreprise au Maroc",
   "implantation-internationale": "Implantation d’entreprise Maroc-Europe",

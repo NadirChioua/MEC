@@ -88,11 +88,11 @@ export const pageEntries: TranslationMap[] = [
     ar: "أدلة عملية من MEC حول تأسيس المقاولات في المغرب والخزينة والحاجة إلى رأس المال العامل والقيادة المالية والتدقيق والعمليات بين المغرب وأوروبا."
   },
   {
-    fr: "Comptabilité d’entreprise à Tanger",
-    nl: "Bedrijfsboekhouding in Tanger",
-    en: "Company accounting in Tangier",
-    es: "Contabilidad de empresas en Tánger",
-    ar: "محاسبة المقاولات في طنجة"
+    fr: "Comptabilité d’entreprise : tenue et bilans",
+    nl: "Bedrijfsboekhouding en jaarrekening",
+    en: "Company accounting and bookkeeping",
+    es: "Contabilidad de empresas y cierre anual",
+    ar: "محاسبة المقاولات ومسك الحسابات"
   },
   {
     fr: "Conseil financier d’entreprise au Maroc",
