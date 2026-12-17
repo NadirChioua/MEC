@@ -973,44 +973,48 @@ export const intlLandingPages: SeoLandingPage[] = [
     slug: "transaction-advisory-morocco",
     group: "transaction",
     locale: "en",
-    seoTitle: "Transaction Advisory & Financial Due Diligence in Morocco | MEC",
+    seoTitle: "Transaction Advisory & Due Diligence in Morocco | MEC",
     eyebrow: "Transaction advisory",
-    title: "Financial due diligence and transaction advisory in Morocco",
+    title: "Transaction advisory and financial due diligence in Morocco",
     description:
-      "Acquisition, equity stake or partnership: MEC reviews the target's accounts, cash, tax and social risks in Morocco to secure your decision and your negotiation.",
+      "Acquisition, stake or partnership in Morocco: MEC reviews the target's accounts, cash, tax and social risks to secure your decision and your negotiation.",
     intro:
-      "Before buying a company, investing in its capital or partnering with a Moroccan business, you need to know what you are really buying. Morocco Europe Consulting performs financial due diligence focused on what changes the decision: quality of earnings, cash, debt, commitments, tax and social risks. Legal aspects are handled with the relevant lawyer or notary.",
+      "Transaction advisory means checking, before you sign, what the company you are buying or investing in is really worth, then turning the findings into negotiation points. Morocco Europe Consulting performs financial, tax and social due diligence on companies in Morocco, focused on what changes the decision: quality of earnings, cash, debt, commitments and risks. Legal aspects are handled with the relevant lawyer or notary.",
     imageSrc: "/images/generated/mec-audit-compliance.webp",
     imageAlt: "Financial due diligence before an acquisition in Morocco",
     outcomes: ["Risks identified before signing", "Earnings and cash normalised", "Documented negotiation points", "A clear report for the decision"],
     sections: [
       {
+        title: "Transaction advisory services we provide",
+        text: "Each assignment starts from your project: full acquisition, equity stake, partnership or preparation of a sale. The scope is set at the start so that the report answers your decision, without unnecessary volume. For a buyer or investor, the review identifies what could change the price or the structure of the deal. For a seller, preparing the figures before opening a data room avoids surprises during negotiation and speeds up the buyer's review.",
+        items: ["Buy-side financial due diligence", "Tax and social due diligence", "Independent review of a business plan", "Vendor preparation before a sale", "Review of a partner before a joint venture"]
+      },
+      {
+        title: "What we review in a Moroccan target",
+        text: "The work is based on the accounts, the tax returns and the management data of the company. We compare them with each other and with the bank statements, to check that reported results turn into cash and that obligations are recorded.",
+        items: ["Financial statements and general ledger", "Tax returns and correspondence with the tax administration", "Payroll and social declarations", "Bank statements, debt and guarantees", "Main customer and supplier contracts, with the legal adviser"]
+      },
+      {
         title: "Due diligence focused on what matters",
-        text: "We start from your questions: what do you want to buy, at what price, with which acceptable risks? The scope of the review follows from them, to avoid a bulky report that does not answer the decision.",
+        text: "We start from your questions: what do you want to buy, at what price, with which acceptable risks? The scope of the review follows from them.",
         items: ["Quality and recurrence of earnings", "Cash, working capital and net debt", "Off-balance-sheet commitments", "Tax and social risks"]
       },
       {
         title: "Findings turned into negotiation levers",
         text: "Each finding is quantified where possible and linked to a concrete consequence: price adjustment, warranty to include, condition precedent or issue to fix before signing. You get documented arguments to negotiate.",
-        items: ["Adjustments and normalisation", "Business plan review", "Points of attention for the contract", "Summary for the decision committee"]
+        items: ["Adjustments and normalisation", "Points of attention for the contract", "Summary for the decision committee"]
+      },
+      {
+        title: "Deliverables",
+        text: "You receive a report that separates material findings from minor points, a summary for the decision committee and the list of negotiation points, each with its possible effect on the price or the contract."
+      },
+      {
+        title: "Why a local team matters",
+        text: "Reading Moroccan accounts, tax returns and social declarations requires knowing how they are prepared in practice. Being based in Tangier, MEC works on site with the target's teams when needed and reports to foreign buyers in English or French."
       },
       {
         title: "After the deal: integrate and manage",
         text: "A successful acquisition is also decided after signing. MEC can set up reporting to the buyer, monthly closing, dashboards and commitment tracking, in particular for European groups taking over a company in Morocco."
-      },
-      {
-        title: "Buy-side and vendor-side support",
-        text: "For a buyer or investor, the review identifies what could change the price or the structure of the deal. For a seller, preparing the figures before opening a data room avoids surprises during negotiation and speeds up the buyer's review.",
-        items: ["Buy-side financial due diligence","Vendor preparation before a sale","Review of a partner before a joint venture","Independent review of a business plan"]
-      },
-      {
-        title: "What we review in a Moroccan target",
-        text: "The work is based on the accounts, the tax returns and the management data of the company. We compare them with each other and with the bank statements, to check that reported results turn into cash and that obligations are recorded.",
-        items: ["Financial statements and general ledger","Tax returns and correspondence with the tax administration","Payroll and social declarations","Bank statements, debt and guarantees","Main customer and supplier contracts, with the legal adviser"]
-      },
-      {
-        title: "Why a local team matters for transactions in Morocco",
-        text: "Reading Moroccan accounts, tax returns and social declarations requires knowing how they are prepared in practice. Being based in Tangier, MEC works on site with the target's teams when needed and reports to foreign buyers in English or French."
       }
     ],
     process: [
@@ -1020,10 +1024,10 @@ export const intlLandingPages: SeoLandingPage[] = [
       { title: "Integration", text: "Reporting, closing and management after signing." }
     ],
     faq: [
+      { question: "What is transaction advisory?", answer: "Financial support around an acquisition, an equity investment or a sale: due diligence, business plan review, negotiation points and integration after signing." },
       { question: "What is financial due diligence?", answer: "An in-depth review of a company's accounts and financial position before a transaction: quality of earnings, cash, debt, commitments and risks. It secures the decision and the negotiation." },
       { question: "Is legal due diligence included?", answer: "MEC covers the financial, tax and social aspects. The legal side (contracts, ownership, litigation, deeds) is handled by the relevant lawyer or notary, with whom we coordinate the timeline and findings." },
       { question: "How long does due diligence take?", answer: "It depends on the scope, the size of the target and data availability. Precise scoping at the start allows a realistic timeline." },
-      { question: "Do you support foreign buyers?", answer: "Yes, in particular European companies acquiring or investing in a company in Morocco, with a report suited to their reporting requirements." },
       { question: "What documents are needed to start a due diligence in Morocco?", answer: "Usually the last financial statements and tax returns, the general ledger, bank statements, payroll records and the main contracts. The list is adjusted to the scope agreed at the start." },
       { question: "Can you work with the buyer's own advisers abroad?", answer: "Yes. We can coordinate with lawyers, auditors and advisers based in Europe and share findings in a format they can integrate into their own work." }
     ],
