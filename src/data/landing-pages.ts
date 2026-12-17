@@ -222,30 +222,43 @@ export const seoLandingPages: SeoLandingPage[] = [
   {
     slug: "conseil-fiscal-tanger",
     group: "fiscal",
-    seoTitle: "Conseil fiscal à Tanger : TVA, IS, déclarations des entreprises | MEC",
-    eyebrow: "Fiscalité des entreprises",
+    seoTitle: "Conseil fiscal à Tanger : TVA, IS et déclarations | MEC",
+    eyebrow: "Conseil fiscal",
     title: "Conseil fiscal et déclarations d’entreprise à Tanger",
     description:
       "TVA, IS, retenues à la source et flux avec l’Europe : MEC organise le calendrier fiscal de votre entreprise à Tanger et sécurise vos déclarations.",
     intro:
-      "La fiscalité d’une entreprise au Maroc ne se limite pas à déclarer à temps. Le modèle commercial et le traitement fiscal doivent rester cohérents, en particulier lorsque l’entreprise facture des clients européens, reçoit des services de l’étranger ou rémunère un non-résident. MEC, cabinet basé à Tanger, organise vos échéances, prépare les déclarations et vous alerte avant les dates clés.",
+      "Un conseil fiscal d’entreprise au Maroc couvre trois choses : tenir le calendrier des déclarations (TVA, impôt sur les sociétés, impôt sur le revenu des salariés, retenues à la source), vérifier que chaque opération est traitée correctement, et anticiper les effets de la loi de finances. Morocco Europe Consulting, cabinet basé à Tanger, prépare vos déclarations, suit les télédéclarations et vous alerte avant chaque échéance, en particulier lorsque votre entreprise travaille avec l’Europe.",
     imageSrc: "/images/sections/finance-table.webp",
     imageAlt: "Suivi des déclarations fiscales d’une entreprise à Tanger",
     outcomes: ["Calendrier fiscal maîtrisé", "Déclarations préparées et suivies", "Flux Maroc-Europe analysés", "Alertes avant les échéances"],
     sections: [
       {
+        title: "Les impôts d’une société au Maroc",
+        text: "Une société marocaine déclare plusieurs impôts, chacun avec sa périodicité et ses règles. La liste exacte dépend de l’activité, du chiffre d’affaires et du régime de l’entreprise : nous la fixons avec vous dès le premier échange, avant de construire le calendrier.",
+        items: ["TVA : déclarations mensuelles ou trimestrielles selon le régime", "Impôt sur les sociétés : acomptes et déclaration annuelle", "Impôt sur le revenu des salariés, retenu sur la paie", "Retenues à la source sur certains paiements", "Liasse fiscale et états de synthèse annuels"]
+      },
+      {
         title: "Un calendrier déclaratif tenu toute l’année",
-        text: "TVA, impôt sur les sociétés, impôt sur le revenu des salariés, retenues à la source et liasse fiscale : chaque obligation a sa périodicité. Nous construisons le calendrier de votre entreprise, préparons les déclarations et suivons les télédéclarations sur les services en ligne de la DGI.",
-        items: ["TVA", "Impôt sur les sociétés", "IR sur salaires et retenues à la source", "Bilan et liasse fiscale"]
+        text: "Chaque obligation a sa date. Nous construisons le calendrier de votre entreprise, indiquons qui fournit quelle pièce et quand, préparons les déclarations et suivons les télédéclarations sur les services en ligne de la DGI. Vous êtes prévenu avant chaque échéance, pas après.",
+        items: ["Calendrier partagé des échéances", "Liste des pièces à fournir chaque mois", "Contrôle avant télédéclaration", "Archivage des accusés de dépôt"]
       },
       {
         title: "Les flux avec l’Europe, analysés avant la facture",
         text: "Une société qui facture des clients européens, reçoit des services intragroupe ou paie un prestataire non résident ne présente pas les mêmes enjeux qu’une activité purement locale. Les conventions fiscales signées par le Maroc avec la France, la Belgique, l’Espagne ou les Pays-Bas doivent être lues au regard des flux réels. Nous cartographions contrats et paiements, puis faisons valider le traitement applicable.",
-        items: ["Facturation de clients européens", "Services intragroupe", "Paiements à des non-résidents", "Conventions fiscales"]
+        items: ["Facturation de clients européens", "Services et refacturations intragroupe", "Paiements à des non-résidents", "Conventions fiscales"]
+      },
+      {
+        title: "Déclarations en retard et contrôle fiscal",
+        text: "Un dossier en retard se reprend dans l’ordre : inventaire des déclarations déposées et manquantes, priorités, pièces à réunir, puis plan de régularisation. En cas de contrôle ou de demande de l’administration, nous préparons les justificatifs, organisons les réponses et coordonnons avec l’avocat fiscaliste lorsque le dossier le demande."
       },
       {
         title: "Chaque loi de finances, traduite pour votre entreprise",
         text: "La loi de finances modifie chaque année une partie des règles. Nous identifions les mesures qui concernent réellement votre activité et adaptons vos prévisions et votre organisation. Les choix fiscaux complexes sont validés selon votre situation, avec les professionnels habilités lorsque c’est nécessaire."
+      },
+      {
+        title: "Conseil fiscal ou représentation fiscale ?",
+        text: "Le conseil fiscal s’adresse aux sociétés établies au Maroc. Une entreprise étrangère qui facture des clients marocains sans y être établie relève plutôt de la représentation fiscale, que MEC assure aussi."
       }
     ],
     process: [
@@ -256,8 +269,11 @@ export const seoLandingPages: SeoLandingPage[] = [
     ],
     faq: [
       { question: "Quelles déclarations fiscales une société doit-elle déposer au Maroc ?", answer: "En général : la TVA, l’impôt sur les sociétés et ses acomptes, l’impôt sur le revenu des salariés, certaines retenues à la source et la liasse fiscale annuelle. La liste exacte et la périodicité dépendent de l’activité et du régime de l’entreprise." },
+      { question: "La TVA se déclare-t-elle chaque mois ou chaque trimestre ?", answer: "Cela dépend du régime de l’entreprise, lié notamment à son chiffre d’affaires. Nous vérifions votre régime au démarrage de la mission et l’intégrons au calendrier." },
       { question: "Pouvez-vous reprendre un dossier en retard ?", answer: "Oui. Le diagnostic commence par l’inventaire des déclarations déposées et manquantes, puis nous établissons un plan de régularisation avec les priorités et les pièces nécessaires." },
-      { question: "Accompagnez-vous les sociétés qui facturent en Europe ?", answer: "Oui. Nous analysons les contrats et les flux avec l’Europe, notamment la TVA, les retenues à la source et l’application des conventions fiscales, puis nous faisons valider les points sensibles." }
+      { question: "Accompagnez-vous les sociétés qui facturent en Europe ?", answer: "Oui. Nous analysons les contrats et les flux avec l’Europe, notamment la TVA, les retenues à la source et l’application des conventions fiscales, puis nous faisons valider les points sensibles." },
+      { question: "Que faire en cas de contrôle fiscal ?", answer: "Réunir rapidement les justificatifs et répondre dans les délais. Nous préparons le dossier, organisons les réponses et coordonnons avec l’avocat fiscaliste si nécessaire." },
+      { question: "Le conseil fiscal peut-il se faire à distance ?", answer: "Oui. Les pièces s’échangent en ligne et les points se font en visioconférence. Notre équipe vous reçoit aussi sur rendez-vous à Tanger." }
     ],
     relatedServices: ["comptabilite", "commerce-maroc-europe", "conseil-financier"],
     keywords: ["conseil fiscal Tanger", "fiscalité entreprise Maroc", "déclaration TVA Maroc", "impôt sur les sociétés Maroc", "fiscaliste Tanger"]
