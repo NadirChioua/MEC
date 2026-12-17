@@ -579,30 +579,47 @@ export const intlLandingPages: SeoLandingPage[] = [
     slug: "tax-advisory-morocco",
     group: "fiscal",
     locale: "en",
-    seoTitle: "Tax Advisory in Morocco: VAT, Corporate Tax & Compliance | MEC",
-    eyebrow: "Corporate tax in Morocco",
-    title: "Tax advisory and tax compliance for companies in Morocco",
+    seoTitle: "Tax Advisory & Compliance Services in Morocco | MEC Tangier",
+    eyebrow: "Tax advisory and compliance",
+    title: "Tax advisory and tax compliance services in Morocco",
     description:
       "VAT, corporate tax, withholding and Morocco–Europe flows: MEC in Tangier runs your company's tax calendar in Morocco and secures your filings.",
     intro:
-      "Corporate tax in Morocco is not only about filing on time. The business model and the tax treatment must stay consistent, especially when a company invoices European clients, receives services from abroad or pays a non-resident. Morocco Europe Consulting, based in Tangier, organises your deadlines, prepares your returns and alerts you before key dates.",
+      "Tax advisory for a company in Morocco covers three things: keeping the filing calendar (VAT, corporate income tax, salary income tax, withholding taxes), checking that each transaction is treated correctly, and anticipating the effects of each Finance Act. Morocco Europe Consulting, based in Tangier, prepares your returns, follows the e-filings and alerts you before every deadline, especially when your business works with Europe.",
     imageSrc: "/images/sections/finance-table.webp",
     imageAlt: "Tax compliance and filings for a company in Morocco",
     outcomes: ["Tax calendar under control", "Returns prepared and tracked", "Morocco–Europe flows analysed", "Alerts before deadlines"],
     sections: [
       {
+        title: "The main taxes a company pays in Morocco",
+        text: "A Moroccan company files several taxes, each with its own frequency and rules. The exact list depends on the activity, the turnover and the company's tax regime, so we set it with you at the first meeting, before building the calendar.",
+        items: ["VAT: monthly or quarterly returns depending on the regime", "Corporate income tax: instalments and annual return", "Salary income tax, withheld through payroll", "Withholding taxes on certain payments", "Annual tax return and financial statements"]
+      },
+      {
         title: "A filing calendar kept all year round",
-        text: "VAT, corporate income tax, salary income tax, withholding taxes and the annual tax return each have their own frequency. We build your company's calendar, prepare the returns and follow the e-filings on the tax administration's (DGI) online services.",
-        items: ["VAT", "Corporate income tax", "Salary tax and withholding taxes", "Annual accounts and tax return"]
+        text: "Every obligation has its date. We build your company's calendar, state who provides which document and when, prepare the returns and follow the e-filings on the tax administration's (DGI) online services. You are alerted before each deadline, not after it.",
+        items: ["Shared deadline calendar", "Monthly list of documents to provide", "Review before e-filing", "Filing receipts kept on record"]
+      },
+      {
+        title: "Tax compliance for foreign subsidiaries",
+        text: "Subsidiaries of foreign groups face specific questions: intra-group invoicing and recharges, payments to the parent company or to non-resident providers, and the tax treaty that applies. We document these flows so that the Moroccan entity stays compliant and the group can explain its figures at headquarters.",
+        items: ["Intra-group services and recharges", "Payments to non-residents", "Tax treaty review", "Documentation for group reporting"]
       },
       {
         title: "Flows with Europe, analysed before you invoice",
-        text: "A company that invoices European clients, receives intra-group services or pays a non-resident provider does not face the same issues as a purely local business. The tax treaties Morocco has signed with France, Belgium, Spain or the Netherlands must be read against the real flows. We map contracts and payments, then have the applicable treatment validated.",
-        items: ["Invoicing European clients", "Intra-group services", "Payments to non-residents", "Tax treaties"]
+        text: "A company that invoices European clients does not face the same issues as a purely local business. The tax treaties Morocco has signed with France, Belgium, Spain or the Netherlands must be read against the real flows. We map contracts and payments, then have the applicable treatment validated."
+      },
+      {
+        title: "Late filings and tax audits",
+        text: "A late file is taken over in order: inventory of filed and missing returns, priorities, documents to gather, then a catch-up plan. If the tax administration audits the company or sends a request, we prepare the supporting documents, organise the replies and coordinate with a tax lawyer when the case requires it."
       },
       {
         title: "Each Finance Act, translated for your business",
-        text: "Morocco's annual Finance Act changes part of the rules every year. We identify the measures that actually affect your business and adapt your forecasts and organisation. Complex tax choices are validated for your situation, with licensed professionals when needed."
+        text: "Morocco's annual Finance Act changes part of the rules every year. We identify the measures that actually affect your business and adapt your forecasts and organisation."
+      },
+      {
+        title: "Tax advisory or fiscal representation?",
+        text: "Tax advisory is for companies established in Morocco. A foreign company that invoices Moroccan customers without a local establishment usually needs fiscal representation instead, which MEC also provides."
       }
     ],
     process: [
@@ -613,11 +630,14 @@ export const intlLandingPages: SeoLandingPage[] = [
     ],
     faq: [
       { question: "Which tax returns must a company file in Morocco?", answer: "Generally VAT, corporate income tax and its instalments, salary income tax, some withholding taxes and the annual tax return. The exact list and frequency depend on the company's activity and tax regime." },
+      { question: "Is VAT filed monthly or quarterly in Morocco?", answer: "It depends on the company's regime, which is linked in particular to its turnover. We check your regime at the start of the assignment and build it into the calendar." },
+      { question: "What does a tax compliance service include?", answer: "Building the filing calendar, preparing and reviewing the returns, e-filing them, keeping the receipts and alerting you before each deadline. MEC can also review specific transactions before you invoice." },
       { question: "Can you take over a file with late filings?", answer: "Yes. The diagnosis starts with an inventory of filed and missing returns, then we set up a catch-up plan with priorities and the documents needed." },
+      { question: "Can you help with a tax audit?", answer: "Yes. We prepare the supporting documents, organise the replies to the tax administration and coordinate with a tax lawyer when needed." },
       { question: "Do you support companies invoicing in Europe?", answer: "Yes. We analyse contracts and flows with Europe, including VAT, withholding taxes and the application of tax treaties, then have the sensitive points validated." }
     ],
     relatedServices: [],
-    keywords: ["tax advisory Morocco", "tax compliance Morocco", "corporate tax Morocco", "VAT Morocco", "tax services Morocco"]
+    keywords: ["tax advisory Morocco", "tax compliance Morocco", "tax services Morocco", "corporate tax Morocco", "VAT Morocco"]
   },
   {
     slug: "fiscaal-advies-marokko",
