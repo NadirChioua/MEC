@@ -336,26 +336,44 @@ export const seoLandingPages: SeoLandingPage[] = [
   {
     slug: "due-diligence-maroc",
     group: "transaction",
-    seoTitle: "Due diligence et conseil en transaction au Maroc | MEC Tanger",
+    seoTitle: "Due diligence et conseil en transaction au Maroc | MEC",
     eyebrow: "Conseil en transaction",
     title: "Due diligence financière et conseil en transaction au Maroc",
     description:
       "Rachat, prise de participation ou partenariat au Maroc : MEC analyse comptes, trésorerie et risques fiscaux et sociaux de la cible avant votre décision.",
     intro:
-      "Avant de racheter une société, d’entrer à son capital ou de s’associer à un partenaire marocain, il faut savoir ce que l’on achète vraiment. Morocco Europe Consulting réalise des due diligences financières centrées sur les points qui changent la décision : qualité des résultats, trésorerie, dettes, engagements, risques fiscaux et sociaux. Les aspects juridiques sont traités avec l’avocat ou le notaire compétent.",
+      "Le conseil en transaction consiste à vérifier, avant de signer, ce que vaut vraiment la société que vous rachetez ou dans laquelle vous investissez, puis à transformer ces constats en points de négociation. Morocco Europe Consulting réalise des due diligences financières, fiscales et sociales sur des sociétés au Maroc, centrées sur ce qui change la décision : qualité des résultats, trésorerie, dettes, engagements et risques. Le volet juridique est traité avec l’avocat ou le notaire compétent.",
     imageSrc: "/images/generated/mec-audit-compliance.webp",
     imageAlt: "Due diligence financière avant une acquisition au Maroc",
     outcomes: ["Risques identifiés avant de signer", "Résultats et trésorerie retraités", "Points de négociation documentés", "Rapport clair pour la décision"],
     sections: [
       {
+        title: "Nos missions de conseil en transaction",
+        text: "Chaque mission part de votre projet : rachat total, prise de participation, partenariat ou préparation d’une cession. Le périmètre est fixé au départ pour que le rapport réponde à votre décision, sans volume inutile.",
+        items: ["Due diligence financière côté acquéreur", "Due diligence fiscale et sociale", "Revue indépendante d’un plan d’affaires", "Préparation des chiffres avant une cession", "Revue d’un partenaire avant une coentreprise"]
+      },
+      {
+        title: "Ce que nous examinons dans une société marocaine",
+        text: "Le travail repose sur les comptes, les déclarations fiscales et les données de gestion de la société. Nous les rapprochons entre eux et avec les relevés bancaires, pour vérifier que les résultats déclarés se transforment en trésorerie et que les obligations sont bien enregistrées.",
+        items: ["États de synthèse et grand livre", "Déclarations fiscales et échanges avec l’administration", "Paie et déclarations sociales", "Relevés bancaires, dettes et garanties", "Principaux contrats clients et fournisseurs, avec le conseil juridique"]
+      },
+      {
         title: "Une due diligence ciblée sur ce qui compte",
-        text: "Nous commençons par vos questions : que voulez-vous acheter, à quel prix, avec quels risques acceptables ? Le périmètre de la revue en découle, pour éviter un rapport volumineux qui ne répond pas à la décision.",
+        text: "Nous commençons par vos questions : que voulez-vous acheter, à quel prix, avec quels risques acceptables ? Le périmètre de la revue en découle.",
         items: ["Qualité et récurrence des résultats", "Trésorerie, BFR et dette nette", "Engagements hors bilan", "Risques fiscaux et sociaux"]
       },
       {
         title: "Des constats transformés en leviers de négociation",
         text: "Chaque point relevé est chiffré lorsque c’est possible et relié à une conséquence concrète : ajustement de prix, garantie à prévoir, condition préalable ou point à corriger avant la signature. Vous disposez ainsi d’éléments documentés pour négocier.",
-        items: ["Retraitements et normalisation", "Revue du plan d’affaires", "Points de vigilance pour le contrat", "Synthèse pour le comité de décision"]
+        items: ["Retraitements et normalisation", "Points de vigilance pour le contrat", "Synthèse pour le comité de décision"]
+      },
+      {
+        title: "Livrables",
+        text: "Vous recevez un rapport qui sépare les constats importants des points mineurs, une synthèse pour le comité de décision et la liste des points de négociation, avec pour chacun sa conséquence possible sur le prix ou sur le contrat."
+      },
+      {
+        title: "Pourquoi une équipe locale compte",
+        text: "Lire des comptes, des déclarations fiscales et sociales marocains suppose de savoir comment ils sont préparés en pratique. Basé à Tanger, MEC travaille sur place avec les équipes de la cible lorsque c’est nécessaire et rend compte aux acquéreurs étrangers en français ou en anglais."
       },
       {
         title: "Après la transaction : intégrer et piloter",
@@ -369,13 +387,15 @@ export const seoLandingPages: SeoLandingPage[] = [
       { title: "Intégration", text: "Reporting, clôture et pilotage après la signature." }
     ],
     faq: [
+      { question: "Qu’est-ce que le conseil en transaction ?", answer: "C’est l’accompagnement financier d’un rachat, d’une prise de participation ou d’une cession : due diligence, revue du plan d’affaires, points de négociation et intégration après la signature." },
       { question: "Qu’est-ce qu’une due diligence financière ?", answer: "C’est une revue approfondie des comptes et de la situation financière d’une entreprise avant une transaction : qualité des résultats, trésorerie, dettes, engagements et risques. Elle sert à sécuriser la décision et la négociation." },
       { question: "La due diligence juridique est-elle incluse ?", answer: "MEC traite les volets financier, fiscal et social. Le volet juridique (contrats, propriété, litiges, actes) est confié à l’avocat ou au notaire compétent, avec lequel nous coordonnons le calendrier et les constats." },
       { question: "Combien de temps dure une due diligence ?", answer: "Cela dépend du périmètre, de la taille de la cible et de la disponibilité des données. Un cadrage précis au départ permet de fixer un calendrier réaliste." },
+      { question: "Quels documents faut-il pour commencer ?", answer: "En général les derniers états de synthèse et déclarations fiscales, le grand livre, les relevés bancaires, les données de paie et les principaux contrats. La liste est ajustée au périmètre convenu." },
       { question: "Accompagnez-vous les acquéreurs étrangers ?", answer: "Oui, notamment les entreprises européennes qui reprennent ou prennent une participation dans une société au Maroc, avec un rapport adapté à leurs exigences de reporting." }
     ],
     relatedServices: ["audit-controle", "conseil-financier", "implantation-internationale"],
-    keywords: ["due diligence Maroc", "due diligence financière Maroc", "conseil en transaction Maroc", "transaction advisory Morocco", "rachat entreprise Maroc"]
+    keywords: ["conseil en transaction Maroc", "due diligence Maroc", "due diligence financière Maroc", "rachat entreprise Maroc", "transaction advisory Morocco"]
   }
 ];
 
