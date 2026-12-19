@@ -178,26 +178,34 @@ export const seoLandingPages: SeoLandingPage[] = [
   {
     slug: "creation-sarl-maroc",
     group: "sarl",
-    seoTitle: "Création de SARL au Maroc : étapes, pièces et accompagnement | MEC",
-    eyebrow: "SARL et SARL AU",
-    title: "Créer une SARL au Maroc : étapes et accompagnement",
+    seoTitle: "Création SARL et SARL AU au Maroc : étapes et capital | MEC",
+    eyebrow: "Création de SARL et SARL AU",
+    title: "Création d’une SARL ou SARL AU au Maroc : étapes, capital et accompagnement",
     description:
-      "SARL ou SARL AU au Maroc : MEC vous aide à choisir la structure, préparer le dossier, suivre les formalités dans l’ordre et lancer la comptabilité.",
+      "Créer ou ouvrir une SARL ou SARL AU au Maroc : choix de la structure, capital, étapes de création dans l’ordre et comptabilité prête dès le démarrage.",
     intro:
-      "La SARL est la forme la plus utilisée par les PME et les entrepreneurs au Maroc. Elle peut compter un associé unique (SARL AU) ou plusieurs associés, dans la limite de cinquante. Depuis la loi n° 21-19 de 2019, le capital minimum n’est plus imposé : il est fixé librement par les associés. Le plus important reste l’ordre des décisions : activité, associés, gérance, capital, siège, puis formalités.",
+      "La création d’une SARL au Maroc est la voie la plus courante pour lancer une PME ou une activité indépendante. La SARL peut compter un associé unique (SARL AU, aussi écrite SARLAU) ou plusieurs associés, dans la limite de cinquante. Depuis la loi n° 21-19 de 2019, le capital minimum n’est plus imposé : il est fixé librement par les associés. Ouvrir une SARL se joue surtout sur l’ordre des décisions : activité, associés, gérance, capital, siège, puis formalités. MEC prépare ce cadrage, suit les étapes et met la comptabilité en place dès le premier mois.",
     imageSrc: "/images/generated/mec-strategy-meeting.webp",
     imageAlt: "Préparation du dossier de création d’une SARL au Maroc",
-    outcomes: ["Structure choisie selon le projet", "Dossier cohérent avant dépôt", "Formalités dans le bon ordre", "Comptabilité prête au démarrage"],
+    outcomes: ["Structure choisie selon le projet", "Dossier cohérent avant dépôt", "Étapes suivies dans le bon ordre", "Comptabilité prête au démarrage"],
     sections: [
       {
-        title: "SARL ou SARL AU : décider avant de rédiger",
-        text: "Le nombre d’associés, la répartition du capital, les pouvoirs du gérant et les règles de décision et de sortie se décident avant la rédaction des statuts. Une structure choisie à la hâte devient contraignante au moment d’ouvrir le capital, de recruter ou de travailler avec un partenaire européen.",
+        title: "SARL ou SARL AU : laquelle choisir ?",
+        text: "La SARL AU convient à l’entrepreneur qui lance seul son activité : il garde le contrôle des décisions et peut ouvrir le capital plus tard. La SARL à plusieurs associés convient aux projets portés à deux ou plus, ou avec un investisseur. Dans les deux cas, le nombre d’associés, la répartition du capital, les pouvoirs du gérant et les règles de décision et de sortie se décident avant la rédaction des statuts.",
         items: ["Associé unique ou plusieurs associés", "Répartition du capital", "Pouvoirs du gérant", "Règles de décision et de sortie"]
       },
       {
-        title: "Les grandes étapes de création",
+        title: "Capital minimum d’une SARL au Maroc",
+        text: "La loi n° 21-19 a supprimé le capital minimum légal de la SARL : les associés fixent librement son montant. Un capital trop faible peut toutefois gêner l’ouverture du compte bancaire, la relation avec les fournisseurs ou une demande de financement. Nous aidons à fixer un montant cohérent avec les besoins réels de démarrage et le budget des premiers mois."
+      },
+      {
+        title: "Les étapes de création d’une société au Maroc",
         text: "Le parcours commence en général par le certificat négatif délivré par l’OMPIC, qui réserve la dénomination. Suivent les statuts, le dépôt et la libération du capital, l’enregistrement, l’immatriculation au registre du commerce, les identifiants fiscaux (IF, ICE, taxe professionnelle) et l’affiliation à la CNSS. Les pièces exactes varient selon la situation et doivent être confirmées avant dépôt, auprès du CRI ou des organismes compétents.",
-        items: ["Certificat négatif (OMPIC)", "Statuts et capital", "Registre du commerce", "IF, ICE, taxe professionnelle", "Affiliation CNSS"]
+        items: ["Certificat négatif (OMPIC)", "Statuts et capital", "Enregistrement et registre du commerce", "IF, ICE, taxe professionnelle", "Affiliation CNSS"]
+      },
+      {
+        title: "Ouvrir une SARL depuis l’étranger",
+        text: "Un associé qui vit en Europe peut créer sa SARL au Maroc. Les pièces à fournir et les éventuelles procurations dépendent de sa situation ; nous les listons dès le cadrage et les faisons vérifier par le notaire ou l’avocat compétent. L’associé suit le dossier à distance, avec un interlocuteur unique à Tanger."
       },
       {
         title: "Démarrer sans retard après l’immatriculation",
@@ -213,11 +221,13 @@ export const seoLandingPages: SeoLandingPage[] = [
     faq: [
       { question: "Quel capital minimum pour une SARL au Maroc ?", answer: "Depuis la loi n° 21-19 de 2019, la SARL n’a plus de capital minimum légal : il est fixé librement par les associés. Le montant doit néanmoins rester cohérent avec les besoins réels de démarrage." },
       { question: "Quelle différence entre SARL et SARL AU ?", answer: "La SARL AU compte un seul associé, la SARL classique en compte plusieurs, jusqu’à cinquante. Le fonctionnement est proche ; les règles de décision et de sortie changent avec le nombre d’associés." },
+      { question: "Quelles sont les étapes pour ouvrir une SARL au Maroc ?", answer: "En général : certificat négatif, statuts, dépôt du capital, enregistrement, registre du commerce, identifiants fiscaux et affiliation CNSS. Les pièces exactes se confirment selon le dossier." },
+      { question: "Peut-on créer une SARL au Maroc en vivant à l’étranger ?", answer: "Oui. Les pièces et les éventuelles procurations dépendent de la situation de l’associé ; nous les listons au cadrage et les faisons vérifier par les professionnels compétents." },
       { question: "Combien de temps faut-il pour créer une SARL ?", answer: "Le délai dépend surtout de la préparation du dossier et des pièces disponibles. Un projet bien cadré avant le dépôt avance plus vite ; nous établissons un calendrier réaliste dès le premier échange." },
       { question: "MEC s’occupe-t-il aussi de la comptabilité après la création ?", answer: "Oui. L’accompagnement peut continuer avec la tenue comptable, les déclarations fiscales et sociales, la paie, la trésorerie et le reporting." }
     ],
     relatedServices: ["comptabilite", "gestion-entreprise", "accompagnement-personnalise"],
-    keywords: ["création SARL Maroc", "créer une SARL au Maroc", "SARL AU Maroc", "capital minimum SARL Maroc", "étapes création société Maroc"]
+    keywords: ["création SARL Maroc", "création SARL AU", "ouvrir une SARL au Maroc", "capital minimum SARL Maroc", "étapes création société Maroc", "SARL au Maroc"]
   },
   {
     slug: "conseil-fiscal-tanger",
