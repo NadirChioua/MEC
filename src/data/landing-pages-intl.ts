@@ -147,45 +147,61 @@ export const intlLandingPages: SeoLandingPage[] = [
     slug: "company-formation-morocco",
     group: "creation",
     locale: "en",
-    seoTitle: "Company Formation & Corporate Services in Morocco | MEC Tangier",
-    eyebrow: "Formation and structuring",
-    title: "Company formation in Morocco, structured from day one",
+    seoTitle: "Corporate Services & Company Formation in Morocco | MEC",
+    eyebrow: "Corporate services and company formation",
+    title: "Corporate services and company formation in Morocco",
     description:
-      "Set up your company in Morocco with a clear financial, tax and accounting roadmap. MEC in Tangier sequences each step and works with notaries and lawyers.",
+      "Corporate services in Morocco: company formation, accounting, tax filings, payroll and administrative follow-up, run from Tangier with one point of contact.",
     intro:
-      "Forming a company in Morocco means aligning business activity, shareholders, governance, funding, banking, tax and social obligations. Morocco Europe Consulting structures these decisions, prepares the timeline and works with the relevant notary or lawyer whenever a legal deed or opinion is required. Founders living abroad keep one dedicated point of contact in Tangier.",
+      "Corporate services in Morocco cover everything a company needs to exist and stay compliant: forming the entity, keeping the books, filing taxes, running payroll and following the administrative calendar year after year. Morocco Europe Consulting handles the financial, accounting and administrative side from Tangier and works with the relevant notary or lawyer whenever a legal deed or opinion is required. Founders and foreign groups get one point of contact for the whole file, before and after incorporation.",
     imageSrc: "/images/generated/mec-strategy-meeting.webp",
-    imageAlt: "Professional support for company formation in Morocco",
-    outcomes: ["Project scoped before filing", "Funding from abroad documented", "Clear administrative timeline", "Accounting ready at launch"],
+    imageAlt: "Corporate services and company formation support in Morocco",
+    outcomes: ["One contact for formation and compliance", "Project scoped before filing", "Accounting and tax ready at launch", "Administrative calendar followed every year"],
     sections: [
       {
-        title: "Turn the idea into a consistent file",
-        text: "We clarify the activity, shareholders, governance, budget and expected cash flows. This groundwork lets the legal and administrative professionals prepare a file that matches how the company will actually operate.",
-        items: ["Business model and budget", "Governance and signing powers", "Funding needs", "Accounting and tax set-up"]
+        title: "What corporate services in Morocco include",
+        text: "A company in Morocco has obligations from its first day: registrations, tax identifiers, social security affiliation, bookkeeping, periodic VAT and corporate tax filings, payroll and annual accounts. MEC groups these into one service so nothing depends on a founder remembering a deadline from abroad.",
+        items: ["Company formation and structuring", "Bookkeeping and annual accounts", "Tax filings and tax calendar", "Payroll and social declarations", "Administrative and compliance follow-up"]
       },
       {
-        title: "Get ready before the first invoice",
-        text: "Banking, VAT, payroll, contracts, supporting documents and reporting all need to be in place before you invoice. MEC builds a launch checklist and helps set up your management tools."
+        title: "Company formation, structured from day one",
+        text: "We start with the decisions that shape the company: activity, shareholders, governance, signing powers, funding and registered office. The legal form, often an SARL (Morocco's limited liability company), follows from those choices. When the file needs a deed or a legal opinion, the relevant notary or lawyer prepares it, and we keep the overall timeline.",
+        items: ["Activity and shareholder structure", "Governance and signing powers", "Funding from abroad documented", "Timeline shared with every adviser"]
       },
       {
-        title: "Multidisciplinary coordination",
-        text: "When the file requires a legal deed or opinion, we work with the relevant notary or lawyer. Each topic goes to the right professional, with one overall follow-up of the project."
+        title: "Incorporation services for founders abroad",
+        text: "Many founders and parent companies set up a Moroccan entity without living in Morocco. We list the documents and any powers of attorney needed for your case during scoping, and have them checked by the professionals concerned. You follow the file remotely, with one contact in Tangier who knows each step."
+      },
+      {
+        title: "Administrative and secretarial follow-up after incorporation",
+        text: "Once the company is registered, the work becomes recurring: approving the annual accounts, keeping registrations and filings up to date, and meeting each tax and social deadline. MEC keeps that calendar, prepares the accounting and tax side, and coordinates with your lawyer or notary for any legal formality, so the company stays in good standing year after year.",
+        items: ["Yearly compliance calendar", "Annual accounts prepared on time", "Filings kept up to date", "Legal formalities coordinated with your lawyer"]
+      },
+      {
+        title: "Ready before the first invoice",
+        text: "Banking, VAT, invoicing, contracts, payroll and reporting all need to be in place before you sell. MEC builds a launch checklist with you and sets up the accounting and reporting tools, so the first months are not spent catching up."
+      },
+      {
+        title: "Why work with a firm in Tangier",
+        text: "Tangier sits between Europe and Morocco, and much of our work involves cross-border companies: subsidiaries, importers, exporters and investors with a base in Europe. We read your figures with both sides in mind and report in a format your finance team abroad can use."
       }
     ],
     process: [
       { title: "Scoping", text: "Activity, shareholders, market, budget and timeline." },
       { title: "Structuring", text: "Governance, funding and organisation scenarios." },
-      { title: "Coordination", text: "Documents, stakeholders, formalities and tracking." },
-      { title: "Launch", text: "Accounting, tax, payroll, cash and dashboard." }
+      { title: "Formation", text: "Documents, advisers, formalities and tracking." },
+      { title: "Ongoing services", text: "Accounting, tax, payroll and the yearly compliance calendar." }
     ],
     faq: [
+      { question: "What are corporate services in Morocco?", answer: "They are the services a company needs to form and stay compliant: incorporation, bookkeeping, annual accounts, tax filings, payroll and administrative follow-up. MEC provides the financial, accounting and administrative side and works with notaries and lawyers for legal deeds." },
+      { question: "Do you offer secretarial services in Morocco?", answer: "We keep the company's administrative and compliance calendar, prepare the accounting and tax side of each obligation, and coordinate with your lawyer or notary for legal formalities. Tell us what your group needs and we will confirm the scope during scoping." },
       { question: "Can a non-resident set up a company in Morocco?", answer: "Yes, it is a common situation. The exact documents and any powers of attorney depend on your case; we list them when scoping the project and have them checked by the relevant professionals." },
-      { question: "What are the first decisions when forming a company in Morocco?", answer: "Clarify the activity, shareholders, governance, funding, registered office and timeline first. The legal form (often an SARL, Morocco's limited liability company) should follow from these choices." },
-      { question: "Does MEC replace a lawyer or a notary?", answer: "No. MEC handles the financial, accounting and operational side and coordinates with licensed professionals for legal deeds and opinions." },
-      { question: "Can you support us after incorporation?", answer: "Yes. Support can continue with bookkeeping, tax filings, cash management, reporting and performance monitoring." }
+      { question: "What are the first decisions when forming a company in Morocco?", answer: "Clarify the activity, shareholders, governance, funding, registered office and timeline first. The legal form, often an SARL, should follow from these choices." },
+      { question: "Does MEC replace a lawyer or a notary?", answer: "No. MEC handles the financial, accounting and administrative side and coordinates with licensed professionals for legal deeds and opinions." },
+      { question: "Can you keep supporting us after incorporation?", answer: "Yes. Support continues with bookkeeping, tax filings, payroll, cash management, reporting and the yearly compliance calendar." }
     ],
     relatedServices: [],
-    keywords: ["company formation Morocco", "corporate services Morocco", "company incorporation Morocco", "set up a company in Morocco", "SARL Morocco"]
+    keywords: ["corporate services Morocco", "secretarial services Morocco", "company formation Morocco", "incorporation services Morocco", "set up a company in Morocco", "SARL Morocco"]
   },
   {
     slug: "set-up-business-morocco",
