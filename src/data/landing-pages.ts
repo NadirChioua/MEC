@@ -27,26 +27,43 @@ export const seoLandingPages: SeoLandingPage[] = [
   {
     slug: "cabinet-comptable-tanger",
     group: "comptable",
-    seoTitle: "Cabinet comptable à Tanger : comptabilité, fiscalité, paie | MEC",
+    seoTitle: "Cabinet comptable à Tanger : fiduciaire et fiscalité | MEC",
     eyebrow: "Cabinet comptable à Tanger",
-    title: "Cabinet comptable à Tanger pour entreprises et investisseurs",
+    title: "Cabinet comptable et fiduciaire à Tanger pour entreprises et investisseurs",
     description:
-      "MEC accompagne les entreprises à Tanger en tenue comptable, fiscalité, reporting, paie, tableaux de bord et pilotage financier.",
+      "Cabinet comptable et fiduciaire à Tanger : tenue comptable, bilans, déclarations fiscales, paie et reporting pour PME, filiales et investisseurs.",
     intro:
-      "Morocco Europe Consulting aide les dirigeants, PME, filiales et investisseurs à fiabiliser leur comptabilité, respecter leurs échéances et transformer leurs chiffres en décisions. Notre équipe basée à Tanger coordonne le suivi comptable, fiscal et financier avec une approche claire et confidentielle.",
+      "Vous cherchez un comptable à Tanger qui tienne vos comptes à jour, respecte vos échéances fiscales et vous explique vos chiffres ? Morocco Europe Consulting est un cabinet comptable et de conseil basé à Tanger. Nous accompagnons dirigeants, PME, filiales de groupes étrangers et investisseurs dans la tenue comptable, la fiscalité, la paie et le reporting, avec une approche claire et confidentielle.",
     imageSrc: "/images/sections/finance-table.webp",
     imageAlt: "Cabinet comptable à Tanger pour la gestion financière des entreprises",
-    outcomes: ["Comptes et échéances mieux maîtrisés", "Reporting lisible pour la direction", "Interlocuteur local à Tanger", "Coordination Maroc-Europe"],
+    outcomes: ["Comptes et échéances maîtrisés", "Reporting lisible pour la direction", "Interlocuteur local à Tanger", "Coordination Maroc-Europe"],
     sections: [
       {
-        title: "Une comptabilité utile à la direction",
-        text: "Au-delà de la tenue des comptes, nous organisons l’information pour expliquer la marge, la trésorerie, les écarts et les engagements. Le reporting est adapté à la taille de l’entreprise et au rythme de décision du dirigeant.",
-        items: ["Tenue et révision comptable", "Bilans et liasses fiscales", "Déclarations et calendrier d’échéances", "Reporting mensuel et tableaux de bord"]
+        title: "Ce que fait notre cabinet comptable à Tanger",
+        text: "Un cabinet comptable, ou fiduciaire comme on dit souvent au Maroc, prend en charge les obligations comptables, fiscales et sociales de l’entreprise. Chez MEC, la mission couvre la tenue et la révision des comptes, la préparation des bilans et des liasses fiscales, les déclarations périodiques et la paie, avec un calendrier d’échéances suivi pour vous.",
+        items: ["Tenue et révision comptable", "Bilans et liasses fiscales", "Déclarations de TVA et d’IS", "Paie et déclarations sociales", "Calendrier d’échéances"]
       },
       {
-        title: "Un accompagnement pour PME, filiales et projets internationaux",
-        text: "Nous intervenons auprès d’entreprises marocaines et de structures internationales présentes à Tanger. Les missions peuvent intégrer le suivi des flux avec l’Europe, la préparation budgétaire, l’analyse des coûts et la coordination avec les conseils juridiques de l’entreprise.",
+        title: "Une comptabilité utile à la direction",
+        text: "Au-delà de la tenue des comptes, nous organisons l’information pour expliquer la marge, la trésorerie, les écarts et les engagements. Le reporting est adapté à la taille de l’entreprise et au rythme de décision du dirigeant, avec des tableaux de bord que la direction lit réellement.",
+        items: ["Reporting mensuel", "Tableaux de bord de direction", "Suivi de trésorerie", "Analyse des coûts et des marges"]
+      },
+      {
+        title: "Fiscalité d’entreprise à Tanger",
+        text: "La comptabilité et la fiscalité vont ensemble. Nous préparons les déclarations à partir de comptes justes, suivons les échéances et signalons à l’avance les points qui demandent une décision. Pour les questions juridiques ou les situations particulières, nous travaillons avec les conseils de l’entreprise."
+      },
+      {
+        title: "PME, filiales et projets internationaux",
+        text: "Nous intervenons auprès d’entreprises marocaines et de structures internationales présentes à Tanger. Les missions peuvent intégrer le suivi des flux avec l’Europe, la préparation budgétaire, l’analyse des coûts et un reporting au format attendu par une maison mère.",
         items: ["PME et dirigeants", "Filiales de groupes étrangers", "Importateurs et exportateurs", "Sociétés en création ou restructuration"]
+      },
+      {
+        title: "Changer de comptable sans perdre le fil",
+        text: "Reprendre un dossier comptable demande de la méthode : inventaire des pièces, reprise des soldes, échéances en cours et accès aux plateformes. Nous établissons un plan de reprise avec vous pour que le changement de cabinet se fasse sans retard de déclaration."
+      },
+      {
+        title: "Comment se passe le suivi au quotidien",
+        text: "Vous transmettez vos pièces au fil du mois, nous les enregistrons et les contrôlons, puis nous revenons vers vous avec les questions utiles avant chaque échéance. Un point régulier permet de revoir les chiffres, les écarts et les décisions à prendre, sans attendre la clôture annuelle pour découvrir un problème."
       },
       {
         title: "Tanger : proximité locale, lecture internationale",
@@ -60,12 +77,15 @@ export const seoLandingPages: SeoLandingPage[] = [
       { title: "Pilotage", text: "Revue régulière des chiffres, écarts, risques et actions." }
     ],
     faq: [
-      { question: "Quels services comptables propose MEC à Tanger ?", answer: "MEC propose notamment tenue et révision comptable, bilans, liasses fiscales, suivi des échéances, reporting financier et tableaux de bord de direction." },
+      { question: "Quels services comptables propose MEC à Tanger ?", answer: "MEC propose notamment tenue et révision comptable, bilans, liasses fiscales, déclarations, paie, suivi des échéances, reporting financier et tableaux de bord de direction." },
+      { question: "Quelle différence entre un cabinet comptable et une fiduciaire ?", answer: "Au Maroc, le mot fiduciaire désigne couramment un cabinet qui prend en charge la comptabilité, la fiscalité et souvent la paie d’entreprises. C’est ce que couvre la mission comptable de MEC à Tanger." },
+      { question: "Peut-on changer de comptable en cours d’année ?", answer: "Oui. Nous établissons un plan de reprise : pièces, soldes, échéances en cours et accès, pour éviter tout retard de déclaration pendant la transition." },
       { question: "Travaillez-vous avec les filiales étrangères ?", answer: "Oui. MEC accompagne des structures marocaines et internationales, notamment sur le reporting, les flux Maroc-Europe et la coordination administrative, financière et fiscale." },
+      { question: "Quels documents faut-il pour commencer ?", answer: "En général : les derniers états financiers, les déclarations récentes, les relevés bancaires et les accès utiles. La liste exacte dépend de votre situation ; nous la précisons lors du premier échange." },
       { question: "Peut-on commencer par un diagnostic ?", answer: "Oui. Un premier échange permet de cadrer le périmètre, les documents disponibles, les urgences et la fréquence de suivi adaptée." }
     ],
     relatedServices: ["comptabilite", "gestion-entreprise", "conseil-financier"],
-    keywords: ["cabinet comptable Tanger", "comptable Tanger", "fiscalité entreprise Tanger", "tenue comptable Tanger", "conseil financier Tanger"]
+    keywords: ["cabinet comptable Tanger", "comptable Tanger", "fiduciaire Tanger", "comptabilité Tanger", "fiscalité entreprise Tanger", "tenue comptable Tanger"]
   },
   {
     slug: "creation-entreprise-maroc",
