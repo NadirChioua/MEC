@@ -324,45 +324,61 @@ export const intlLandingPages: SeoLandingPage[] = [
     slug: "crear-empresa-marruecos",
     group: "creation",
     locale: "es",
-    seoTitle: "Abrir una empresa en Marruecos: constitución paso a paso | MEC",
+    seoTitle: "Abrir empresa en Marruecos: constitución paso a paso | MEC",
     eyebrow: "Creación y estructuración",
-    title: "Crear una empresa en Marruecos con un método claro",
+    title: "Abrir una empresa en Marruecos: pasos, forma jurídica y acompañamiento",
     description:
-      "Cree su empresa en Marruecos con una hoja de ruta financiera, fiscal y contable. MEC, en Tánger, ordena cada etapa y coordina con notarios y abogados.",
+      "Abrir una empresa en Marruecos desde España: forma jurídica, pasos de constitución, banco y contabilidad lista desde el inicio, con MEC en Tánger.",
     intro:
-      "Crear una empresa en Marruecos exige alinear actividad, socios, gobernanza, financiación, banco, fiscalidad y obligaciones sociales. Morocco Europe Consulting estructura estas decisiones, prepara el calendario y trabaja con el notario o el abogado competente cuando el expediente requiere un acto o un dictamen jurídico. Desde Tánger, frente al Estrecho, acompañamos los proyectos que nacen en España.",
+      "Abrir una empresa en Marruecos es un proyecto frecuente para empresarios y sociedades españolas, y Tánger está a una hora de ferry de la península. El reto no es solo presentar un expediente: hay que alinear actividad, socios, gobernanza, financiación, banco, fiscalidad y obligaciones sociales antes de empezar a facturar. Morocco Europe Consulting estructura esas decisiones, prepara el calendario y trabaja con el notario o el abogado competente cuando el expediente requiere un acto o un dictamen jurídico. Usted tiene un único interlocutor en Tánger durante todo el proceso.",
     imageSrc: "/images/generated/mec-strategy-meeting.webp",
-    imageAlt: "Acompañamiento profesional para crear una empresa en Marruecos",
-    outcomes: ["Proyecto definido antes del depósito", "Financiación y flujos documentados", "Calendario administrativo claro", "Contabilidad lista desde el inicio"],
+    imageAlt: "Acompañamiento profesional para abrir una empresa en Marruecos",
+    outcomes: ["Proyecto definido antes del depósito", "Financiación y flujos documentados", "Pasos de constitución en orden", "Contabilidad lista desde el inicio"],
     sections: [
       {
+        title: "Qué forma jurídica elegir",
+        text: "La forma más utilizada por pymes y emprendedores es la SARL, equivalente a la sociedad limitada española. Puede tener un socio único (SARL AU) o varios socios, hasta cincuenta. Desde la ley n.º 21-19 de 2019, la SARL ya no tiene capital mínimo legal: lo fijan libremente los socios. La forma adecuada depende de la actividad, del número de socios y de cómo se tomarán las decisiones, por eso la definimos antes de redactar los estatutos.",
+        items: ["SARL o SARL AU", "Reparto del capital", "Poderes del gerente", "Reglas de decisión y de salida"]
+      },
+      {
+        title: "Los pasos para constituir una empresa en Marruecos",
+        text: "El recorrido suele empezar con el certificado negativo de la OMPIC, que reserva la denominación social. Siguen los estatutos, el depósito del capital, el registro, la inscripción en el registro mercantil, los identificadores fiscales (IF, ICE e impuesto profesional) y la afiliación a la CNSS, la seguridad social marroquí. Los documentos exactos dependen de cada situación y se confirman antes del depósito con el CRI o los organismos competentes.",
+        items: ["Certificado negativo (OMPIC)", "Estatutos y capital", "Registro mercantil", "IF, ICE e impuesto profesional", "Afiliación a la CNSS"]
+      },
+      {
+        title: "Abrir la empresa desde España",
+        text: "Un socio que vive en España puede abrir una empresa en Marruecos. Los documentos y los posibles poderes notariales dependen de su situación; los enumeramos al definir el proyecto y los validamos con el notario o el abogado competente. Usted sigue el expediente a distancia y viaja solo cuando un trámite lo exige."
+      },
+      {
         title: "Convertir la idea en un expediente coherente",
-        text: "Aclaramos la actividad, los socios, la gobernanza, el presupuesto y los flujos previstos. Esta base permite a los profesionales jurídicos y administrativos preparar un expediente acorde con el funcionamiento real de la empresa.",
+        text: "Aclaramos la actividad, los socios, la gobernanza, el presupuesto y los flujos previstos con España. Esta base permite a los profesionales jurídicos y administrativos preparar un expediente acorde con el funcionamiento real de la empresa.",
         items: ["Modelo de negocio y presupuesto", "Gobernanza y poderes", "Necesidades de financiación", "Organización contable y fiscal"]
       },
       {
-        title: "Preparar las decisiones antes de la primera factura",
-        text: "El banco, el IVA, las nóminas, los contratos, los justificantes y el reporting deben anticiparse. MEC organiza una lista de verificación de lanzamiento y acompaña la puesta en marcha de las herramientas de gestión."
+        title: "Preparar todo antes de la primera factura",
+        text: "El banco, el IVA, la facturación, las nóminas, los contratos y el reporting deben estar listos antes de vender. MEC organiza una lista de verificación de lanzamiento y puede llevar la contabilidad y las declaraciones desde el primer mes."
       },
       {
         title: "Una coordinación multidisciplinar",
-        text: "Cuando el expediente requiere un acto o un dictamen jurídico, trabajamos con el notario o el abogado competente. Cada tema se dirige al profesional adecuado, con un seguimiento global del proyecto."
+        text: "Cuando el expediente requiere un acto o un dictamen jurídico, trabajamos con el notario o el abogado competente. Cada tema se dirige al profesional adecuado, con un seguimiento global del proyecto y un calendario compartido."
       }
     ],
     process: [
       { title: "Definición del proyecto", text: "Actividad, socios, mercado, presupuesto y calendario." },
-      { title: "Estructuración", text: "Escenarios de gobernanza, financiación y organización." },
-      { title: "Coordinación", text: "Documentos, intervinientes, trámites y seguimiento." },
-      { title: "Arranque", text: "Contabilidad, fiscalidad, nóminas, tesorería y cuadro de mando." }
+      { title: "Estructuración", text: "Forma jurídica, gobernanza, financiación y organización." },
+      { title: "Constitución", text: "Denominación, estatutos, registro e identificadores." },
+      { title: "Arranque", text: "Banco, contabilidad, fiscalidad, nóminas y cuadro de mando." }
     ],
     faq: [
-      { question: "¿Puede un no residente crear una empresa en Marruecos?", answer: "Sí, es una situación frecuente. Los documentos exactos y los posibles poderes dependen de cada caso; los enumeramos al definir el proyecto y los validamos con los profesionales competentes." },
-      { question: "¿Cuáles son las primeras decisiones para crear una empresa en Marruecos?", answer: "Primero hay que aclarar la actividad, los socios, la gobernanza, la financiación, el domicilio social y el calendario. La forma jurídica (a menudo una SARL, equivalente a la sociedad limitada) se deduce de esas decisiones." },
+      { question: "¿Puede un no residente abrir una empresa en Marruecos?", answer: "Sí, es una situación frecuente. Los documentos exactos y los posibles poderes dependen de cada caso; los enumeramos al definir el proyecto y los validamos con los profesionales competentes." },
+      { question: "¿Cuál es el capital mínimo de una SARL en Marruecos?", answer: "Desde la ley n.º 21-19 de 2019, la SARL no tiene capital mínimo legal: lo fijan libremente los socios. Aun así, el importe debe ser coherente con las necesidades reales de arranque." },
+      { question: "¿Cuáles son los pasos para constituir una empresa en Marruecos?", answer: "En general: certificado negativo, estatutos, depósito del capital, registro, registro mercantil, identificadores fiscales y afiliación a la CNSS. Los documentos exactos se confirman según cada expediente." },
+      { question: "¿Cuánto tiempo se tarda en abrir una empresa?", answer: "Depende sobre todo de la preparación del expediente y de los documentos disponibles. Un proyecto bien definido avanza más rápido; fijamos un calendario realista desde la primera conversación." },
       { question: "¿MEC sustituye al abogado o al notario?", answer: "No. MEC se ocupa de los aspectos financieros, contables y operativos y coordina con los profesionales habilitados para los actos y dictámenes jurídicos." },
-      { question: "¿Nos acompañan después de la creación?", answer: "Sí. El acompañamiento puede continuar con la contabilidad, las declaraciones, la tesorería, el reporting y el seguimiento de la actividad." }
+      { question: "¿Nos acompañan después de la creación?", answer: "Sí. El acompañamiento puede continuar con la contabilidad, las declaraciones, las nóminas, la tesorería y el reporting." }
     ],
     relatedServices: [],
-    keywords: ["abrir empresa en Marruecos", "constitución de empresas en Marruecos", "crear empresa en Marruecos", "SARL Marruecos", "consultoría negocios Marruecos"]
+    keywords: ["abrir empresa en Marruecos", "constitución de empresas en Marruecos", "crear empresa en Marruecos", "SARL Marruecos", "abrir empresa en Marruecos desde España"]
   },
   {
     slug: "implantacion-empresa-marruecos",
