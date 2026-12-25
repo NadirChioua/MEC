@@ -433,26 +433,43 @@ export const intlLandingPages: SeoLandingPage[] = [
     slug: "asesoria-contable-tanger",
     group: "comptable",
     locale: "es",
-    seoTitle: "Asesoría contable y fiscal en Tánger para empresas | MEC",
+    seoTitle: "Asesoría contable y gestoría en Tánger, Marruecos | MEC",
     eyebrow: "Asesoría contable en Tánger",
-    title: "Asesoría contable en Tánger para empresas e inversores",
+    title: "Asesoría contable y gestoría en Marruecos, desde Tánger",
     description:
-      "MEC acompaña a las empresas en Tánger en contabilidad, fiscalidad, reporting, nóminas, cuadros de mando y control financiero.",
+      "Asesoría y gestoría en Marruecos desde Tánger: contabilidad, cuentas anuales, declaraciones fiscales, nóminas y reporting para pymes y filiales.",
     intro:
-      "Morocco Europe Consulting ayuda a directivos, pymes, filiales e inversores a fiabilizar su contabilidad, cumplir sus plazos y convertir sus cifras en decisiones. Nuestro equipo en Tánger coordina el seguimiento contable, fiscal y financiero con un enfoque claro y confidencial.",
+      "¿Busca una asesoría o una gestoría en Marruecos que lleve su contabilidad, presente sus declaraciones a tiempo y le explique sus cifras? Morocco Europe Consulting es un despacho de contabilidad y asesoramiento con sede en Tánger. Acompañamos a directivos, pymes, filiales de grupos españoles y europeos e inversores en contabilidad, fiscalidad, nóminas y reporting, con un enfoque claro y confidencial y un único interlocutor.",
     imageSrc: "/images/sections/finance-table.webp",
     imageAlt: "Asesoría contable en Tánger para la gestión financiera de empresas",
     outcomes: ["Cuentas y plazos bajo control", "Reporting claro para la dirección", "Interlocutor local en Tánger", "Coordinación Marruecos-Europa"],
     sections: [
       {
-        title: "Una contabilidad útil para la dirección",
-        text: "Más allá de llevar las cuentas, organizamos la información para explicar el margen, la tesorería, las desviaciones y los compromisos. El reporting se adapta al tamaño de la empresa y al ritmo de decisión del directivo.",
-        items: ["Contabilidad y revisión", "Cuentas anuales y declaración fiscal", "Declaraciones y calendario de plazos", "Reporting mensual y cuadros de mando"]
+        title: "Qué hace nuestra asesoría en Marruecos",
+        text: "Lo que en España se encarga a una gestoría o a una asesoría, en Marruecos lo lleva un despacho contable, a menudo llamado fiduciaria. En MEC la misión cubre la contabilidad y su revisión, las cuentas anuales y la declaración fiscal, las declaraciones periódicas, las nóminas y el calendario de plazos, que seguimos por usted.",
+        items: ["Contabilidad y revisión", "Cuentas anuales y declaración fiscal", "Declaraciones de IVA e impuesto de sociedades", "Nóminas y declaraciones sociales", "Calendario de plazos"]
       },
       {
-        title: "Para pymes, filiales y proyectos internacionales",
-        text: "Trabajamos con empresas marroquíes y estructuras internacionales presentes en Tánger. Las misiones pueden incluir los flujos con Europa, el presupuesto, el análisis de costes y la coordinación con los asesores jurídicos de la empresa.",
+        title: "Una contabilidad útil para la dirección",
+        text: "Más allá de llevar las cuentas, organizamos la información para explicar el margen, la tesorería, las desviaciones y los compromisos. El reporting se adapta al tamaño de la empresa y al ritmo de decisión del directivo, con cuadros de mando que la dirección realmente utiliza.",
+        items: ["Reporting mensual", "Cuadros de mando", "Seguimiento de tesorería", "Análisis de costes y márgenes"]
+      },
+      {
+        title: "Fiscalidad de empresa en Marruecos",
+        text: "La contabilidad y la fiscalidad van juntas. Preparamos las declaraciones a partir de cuentas correctas, seguimos los plazos y le avisamos con antelación de los puntos que requieren una decisión. Para las cuestiones jurídicas o las situaciones particulares, trabajamos con los asesores de la empresa, de modo que cada tema llegue al profesional adecuado."
+      },
+      {
+        title: "Filiales y empresas con matriz en España",
+        text: "Muchas empresas instaladas en Tánger dependen de una matriz en España o en otro país europeo. Preparamos la información en un formato que el equipo financiero de la matriz puede usar, seguimos los flujos con Europa y coordinamos con los asesores jurídicos y fiscales de la empresa.",
         items: ["Pymes y directivos", "Filiales de grupos extranjeros", "Importadores y exportadores", "Empresas en creación o reestructuración"]
+      },
+      {
+        title: "Cambiar de asesoría sin perder el hilo",
+        text: "Retomar un expediente contable exige método: inventario de documentos, saldos de apertura, plazos en curso y accesos a las plataformas. Preparamos con usted un plan de traspaso para que el cambio se haga sin retrasos en las declaraciones."
+      },
+      {
+        title: "Cómo es el seguimiento en el día a día",
+        text: "Usted nos envía los justificantes a lo largo del mes, nosotros los registramos y controlamos, y volvemos con las preguntas útiles antes de cada plazo. Una revisión periódica permite repasar cifras, desviaciones y decisiones sin esperar al cierre anual. Así los problemas se detectan cuando todavía hay margen para corregirlos."
       },
       {
         title: "Tánger: cercanía local, visión internacional",
@@ -466,12 +483,15 @@ export const intlLandingPages: SeoLandingPage[] = [
       { title: "Control", text: "Revisión periódica de cifras, desviaciones, riesgos y acciones." }
     ],
     faq: [
-      { question: "¿Qué servicios contables ofrece MEC en Tánger?", answer: "Entre otros, contabilidad y revisión, cuentas anuales, declaraciones fiscales, seguimiento de plazos, reporting financiero y cuadros de mando para la dirección." },
-      { question: "¿Trabajan con filiales extranjeras?", answer: "Sí. MEC acompaña estructuras marroquíes e internacionales, en particular en reporting, flujos Marruecos-Europa y coordinación administrativa, financiera y fiscal." },
+      { question: "¿Qué servicios contables ofrece MEC en Tánger?", answer: "Entre otros, contabilidad y revisión, cuentas anuales, declaraciones fiscales, nóminas, seguimiento de plazos, reporting financiero y cuadros de mando para la dirección." },
+      { question: "¿Existe la gestoría en Marruecos?", answer: "No con ese nombre. Las tareas que en España lleva una gestoría las asume en Marruecos un despacho contable o fiduciaria. Es lo que cubre la misión contable de MEC en Tánger." },
+      { question: "¿Trabajan con filiales de empresas españolas?", answer: "Sí. MEC acompaña estructuras marroquíes e internacionales, en particular en reporting, flujos Marruecos-Europa y coordinación administrativa, financiera y fiscal." },
+      { question: "¿Se puede cambiar de asesoría a mitad de año?", answer: "Sí. Preparamos un plan de traspaso con los documentos, los saldos, los plazos en curso y los accesos, para evitar retrasos en las declaraciones." },
+      { question: "¿Qué documentos hacen falta para empezar?", answer: "En general: los últimos estados financieros, las declaraciones recientes, los extractos bancarios y los accesos necesarios. La lista exacta depende de su situación; la concretamos en la primera conversación." },
       { question: "¿Podemos empezar con un diagnóstico?", answer: "Sí. Una primera conversación permite definir el alcance: documentos disponibles, urgencias y la frecuencia de seguimiento adecuada." }
     ],
     relatedServices: [],
-    keywords: ["asesoría contable Tánger", "gestoría Tánger", "contable en Tánger", "asesoría fiscal Marruecos", "contabilidad Marruecos"]
+    keywords: ["asesoría contable Tánger", "gestoría en Marruecos", "asesoría en Marruecos", "contable en Tánger", "contabilidad Marruecos"]
   },
 
   // ───────────────────────── العربية ─────────────────────────
