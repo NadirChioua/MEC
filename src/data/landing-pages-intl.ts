@@ -384,7 +384,7 @@ export const intlLandingPages: SeoLandingPage[] = [
     slug: "implantacion-empresa-marruecos",
     group: "implantation",
     locale: "es",
-    seoTitle: "Asesoría internacional en Marruecos: implantar su empresa | MEC",
+    seoTitle: "Implantación de empresas en Marruecos | MEC Tánger",
     eyebrow: "Desarrollo Marruecos-Europa",
     title: "Implantar su empresa en Marruecos: filial, sucursal o alianza",
     description:
@@ -739,7 +739,7 @@ export const intlLandingPages: SeoLandingPage[] = [
     slug: "asesoria-fiscal-marruecos",
     group: "fiscal",
     locale: "es",
-    seoTitle: "Asesoría fiscal en Marruecos: IVA, impuesto de sociedades | MEC",
+    seoTitle: "Asesoría fiscal en Marruecos: IVA y sociedades | MEC",
     eyebrow: "Fiscalidad de empresas en Marruecos",
     title: "Asesoría fiscal y declaraciones para empresas en Marruecos",
     description:
@@ -933,7 +933,7 @@ export const intlLandingPages: SeoLandingPage[] = [
     slug: "representante-fiscal-marruecos",
     group: "representation",
     locale: "es",
-    seoTitle: "Representante fiscal en Marruecos para empresas no residentes | MEC",
+    seoTitle: "Representante fiscal en Marruecos para no residentes | MEC",
     eyebrow: "Representante fiscal",
     title: "Representación fiscal en Marruecos para empresas extranjeras",
     description:
@@ -1316,7 +1316,7 @@ export const intlLandingPages: SeoLandingPage[] = [
     slug: "invertir-en-marruecos-desde-espana",
     group: "mre",
     locale: "es",
-    seoTitle: "Invertir en Marruecos desde España: crear su empresa | MEC Tánger",
+    seoTitle: "Invertir en Marruecos desde España: crear su empresa | MEC",
     eyebrow: "Marroquíes residentes en España",
     title: "Invertir y emprender en Marruecos viviendo en España",
     description:
